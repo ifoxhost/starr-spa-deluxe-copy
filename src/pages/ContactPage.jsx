@@ -1,0 +1,116 @@
+import React from "react";
+import { Helmet } from "react-helmet-async";
+import { Phone, MessageCircle, Mail, MapPin, Clock } from "lucide-react";
+import Navbar from "@/components/spa/Navbar";
+import Footer from "@/components/spa/Footer";
+import WhatsAppButton from "@/components/spa/WhatsAppButton";
+import { spaInfo } from "@/data/spaInfoData";
+import TherapistsGallerySection from "@/components/spa/TherapistsGallerySection";
+
+export default function ContactPage() {
+  return (
+    <>
+      <Helmet>
+        <title>Contact & Book | The Gentlemen Spa</title>
+        <meta name="description" content="Contact The Gentlemen Spa in Sandton, Johannesburg. Call or WhatsApp to book your session." />
+      </Helmet>
+      <Navbar />
+      <WhatsAppButton />
+
+      <div className="pt-16 bg-black min-h-screen">
+        <div className="bg-gray-950 py-20 px-4 text-center">
+          <p className="text-yellow-500 text-sm uppercase tracking-widest mb-3">Get In Touch</p>
+          <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">Contact & Book</h1>
+          <p className="text-gray-400 max-w-xl mx-auto">Ready to experience luxury? Contact us to book your session or ask any questions.</p>
+        </div>
+
+        <div className="max-w-5xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-10">
+          {/* Contact cards */}
+          <div className="space-y-6">
+            <div className="bg-gray-900 rounded-xl p-6 border border-gray-800">
+              <h2 className="text-white font-bold text-lg mb-6">Contact Us</h2>
+              <div className="space-y-4">
+                <a href={`https://wa.me/${spaInfo.phoneRaw}`} target="_blank" rel="noreferrer"
+                  className="flex items-center gap-4 bg-green-500/10 border border-green-500/30 rounded-lg p-4 hover:bg-green-500/20 transition-colors group">
+                  <div className="bg-green-500 p-3 rounded-full">
+                    <MessageCircle className="w-6 h-6 text-white" />
+                  </div>
+                  <div>
+                    <p className="text-green-400 font-semibold">WhatsApp</p>
+                    <p className="text-gray-300 text-sm">{spaInfo.phone}</p>
+                    <p className="text-gray-500 text-xs mt-1">Fastest response</p>
+                  </div>
+                </a>
+
+                <a href={`tel:${spaInfo.phone}`}
+                  className="flex items-center gap-4 bg-yellow-500/10 border border-yellow-500/30 rounded-lg p-4 hover:bg-yellow-500/20 transition-colors">
+                  <div className="bg-yellow-500 p-3 rounded-full">
+                    <Phone className="w-6 h-6 text-black" />
+                  </div>
+                  <div>
+                    <p className="text-yellow-400 font-semibold">Call Us</p>
+                    <p className="text-gray-300 text-sm">{spaInfo.phone}</p>
+                    <p className="text-gray-500 text-xs mt-1">Direct booking</p>
+                  </div>
+                </a>
+
+                <a href={`mailto:${spaInfo.email}`}
+                  className="flex items-center gap-4 bg-gray-800 border border-gray-700 rounded-lg p-4 hover:bg-gray-700 transition-colors">
+                  <div className="bg-gray-600 p-3 rounded-full">
+                    <Mail className="w-6 h-6 text-white" />
+                  </div>
+                  <div>
+                    <p className="text-white font-semibold">Email</p>
+                    <p className="text-gray-300 text-sm">{spaInfo.email}</p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          {/* Info */}
+          <div className="space-y-6">
+            <div className="bg-gray-900 rounded-xl p-6 border border-gray-800">
+              <h2 className="text-white font-bold text-lg mb-4 flex items-center gap-2">
+                <MapPin className="w-5 h-5 text-yellow-500" /> Location
+              </h2>
+              <p className="text-gray-400 mb-2">{spaInfo.location}</p>
+              <p className="text-gray-500 text-sm">{spaInfo.note}</p>
+            </div>
+
+            <div className="bg-gray-900 rounded-xl p-6 border border-gray-800">
+              <h2 className="text-white font-bold text-lg mb-4 flex items-center gap-2">
+                <Clock className="w-5 h-5 text-yellow-500" /> Opening Hours
+              </h2>
+              <div className="space-y-3">
+                {[
+                  ["Monday – Saturday", "9:00 AM – 8:00 PM"],
+                  ["Sunday", "9:00 AM – 4:00 PM"],
+                ].map(([day, time]) => (
+                  <div key={day} className="flex justify-between items-center border-b border-gray-800 pb-2 last:border-0">
+                    <span className="text-gray-300 text-sm">{day}</span>
+                    <span className="text-yellow-500 font-medium text-sm">{time}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div className="bg-yellow-500 rounded-xl p-6 text-center">
+              <h3 className="text-black font-bold text-lg mb-2">Ready to Book?</h3>
+              <p className="text-black/70 text-sm mb-4">WhatsApp is the fastest way to reach us and confirm your booking.</p>
+              <a href={`https://wa.me/${spaInfo.phoneRaw}?text=Hi, I'd like to book a session at The Gentlemen Spa.`}
+                target="_blank" rel="noreferrer"
+                className="bg-black text-white font-bold px-6 py-3 rounded hover:bg-gray-900 transition-colors inline-flex items-center gap-2">
+                <MessageCircle className="w-5 h-5" /> WhatsApp Now
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <TherapistsGallerySection title="Choose Your Therapist" subtitle="Browse our team and book your preferred therapist directly via WhatsApp." />
+
+      <Footer />
+    </>
+  );
+}
