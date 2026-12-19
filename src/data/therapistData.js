@@ -1,90 +1,53 @@
-const BASE = "https://raw.githubusercontent.com/ifoxhost/gentlemen-spa-deluxe/main/public/lovable-uploads";
+const KINKY = {
+  maskRedHeels: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/6f5d51ec82912a4d58f59aa938c14c20_WhatsAppImage2026-12-13at163335.jpeg",
+  maskBW: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/ff2d5d64ed36c04fb9f41f4f4c039d0e_WhatsAppImage2026-12-13at163334.jpeg",
+  roses: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/007b0c37bb12a92bbc2b5e692c24007c_WhatsAppImage2026-12-13at163333.jpeg",
+  video: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/e1180088f4c8d1a9bf89a1226b53ea1e_WhatsAppVideo2026-12-13at163344.mp4"
+};
+
+const TODAY = {
+  heels: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/876010bc6753e3240fcd3079a482deae_Nuru-Cover.png",
+  heelsBW: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/c786ff56c70a60086451a7978b3e2b9e_images5.jpg",
+  bedroomBW: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/d35031d5afcb71bb8a594be01cf40ec7_Inline-image-3-3000x2000.webp",
+  chair: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/5fcd027691254f333ca811eadef7026e_images4.jpg",
+  flowers: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/955ade5949acd1f83d134e226815101b_images2.jpg",
+  pink: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/08f987ff9cdc6bde1d0fe6473cdf73d9_images3.jpg"
+};
 
 export const therapists = [
   {
-    id: 2,
-    name: "Victoria",
-    specialty: "Swedish & Reflexology",
-    image: "https://media.base44.com/images/public/69bd7eac115462ac9ddb0ff1/fe950f479_Victoria.png",
-    secondaryImage: "https://media.base44.com/images/public/69bd7eac115462ac9ddb0ff1/ac6486852_Victoria2.png",
+    id: 1,
+    name: "Kinky",
+    specialty: "Sensual, Nuru & BDSM",
+    image: KINKY.maskRedHeels,
+    secondaryImage: KINKY.maskBW,
+    video: KINKY.video,
     galleryImages: [
-      `${BASE}/7c808e78-517c-44a0-92c3-911b6544f4e5.png`,
-      `${BASE}/121423b6-6183-4861-8860-b6e22b5f8ad2.png`,
-      `${BASE}/b0510b28-875a-4074-b0eb-487a8c6dfcd8.png`,
+      KINKY.roses,
+      KINKY.maskBW,
+      TODAY.heels,
+      TODAY.bedroomBW,
+      TODAY.chair,
+      TODAY.flowers,
+      TODAY.pink,
+      TODAY.heelsBW
     ],
-    bio: "Victoria specializes in Swedish massage and reflexology, using premium oils to enhance the sensual massage experience.",
-    expertise: ["Swedish Massage", "Reflexology", "Sensual Massage", "Nuru Massage", "Stress Management"],
-    escortServices: true
-  },
-  {
-    id: 22,
-    name: "Chantelle",
-    specialty: "Sensual & Nuru Massage",
-    image: "https://media.base44.com/images/public/69bd7eac115462ac9ddb0ff1/83939c105_chantelle.jpg",
-    secondaryImage: "https://media.base44.com/images/public/69bd7eac115462ac9ddb0ff1/228dde80e_chantelle2.jpg",
-    bio: "Chantelle is a passionate and skilled therapist who brings elegance and sensuality to every session, specialising in Nuru and tantric massage techniques.",
-    expertise: ["Nuru Massage", "Premium Nuru Experience", "Sensual Massage", "Tantric Massage", "Swedish Massage"],
-    escortServices: true
-  },
-  {
-    id: 34,
-    name: "Michelle",
-    specialty: "Sensual & Erotic Massage",
-    image: "https://media.base44.com/images/public/69bd7eac115462ac9ddb0ff1/ff1ad7862_MichelleFemale.jpg",
-    secondaryImage: "https://media.base44.com/images/public/69bd7eac115462ac9ddb0ff1/92a3cd160_MichelleFemale2.jpg",
-    bio: "Michelle is an alluring and passionate female therapist with a curvaceous figure and a natural gift for sensual touch, specialising in erotic and body-to-body massage experiences that stimulate all the senses.",
-    expertise: ["Erotic Massage", "Sensual Massage", "Body-to-Body Massage", "Nuru Massage"],
-    escortServices: true,
-    badge: null
-  },
-  {
-    id: 33,
-    name: "Stacy",
-    specialty: "Sensual & Erotic Massage",
-    image: "https://media.base44.com/images/public/69bd7eac115462ac9ddb0ff1/07bb05885_Stacy.jpg",
-    secondaryImage: "https://media.base44.com/images/public/69bd7eac115462ac9ddb0ff1/0a9bf9b43_Stacy2.jpg",
-    bio: "Stacy is a bold and sensual female therapist who brings an irresistible energy to every session, specialising in erotic and body-to-body massage experiences designed to awaken the senses.",
-    expertise: ["Erotic Massage", "Sensual Massage", "Body-to-Body Massage", "Nuru Massage"],
-    escortServices: true,
-    badge: null
-  },
-  {
-    id: 32,
-    name: "Barbie Doll",
-    specialty: "Sensual & Body-to-Body Massage",
-    image: "https://media.base44.com/images/public/69bd7eac115462ac9ddb0ff1/58fd028ec_Barbiedoll.jpg",
-    secondaryImage: "https://media.base44.com/images/public/69bd7eac115462ac9ddb0ff1/2dfd2f33e_Barbiedoll2.jpg",
-    bio: "Barbie Doll is a stunning and playful female therapist with a magnetic personality, specialising in sensual and body-to-body massage experiences that leave clients feeling utterly relaxed and revitalised.",
-    expertise: ["Sensual Massage", "Body-to-Body Massage", "Nuru Massage", "Swedish Massage"],
-    escortServices: true,
-    badge: null
-  },
-  {
-    id: 31,
-    name: "Lollipop",
-    specialty: "Sensual & Tantric Massage",
-    image: "https://media.base44.com/images/public/69bd7eac115462ac9ddb0ff1/d975adcda_Lollipopshemale.jpg",
-    secondaryImage: "https://media.base44.com/images/public/69bd7eac115462ac9ddb0ff1/f4df3b291_Lollipopshemale2.jpg",
-    bio: "Lollipop is a vibrant and captivating shemale therapist who brings a unique and unforgettable energy to every session, specialising in sensual and tantric massage experiences.",
-    expertise: ["Sensual Massage", "Tantric Massage", "Nuru Massage", "Swedish Massage"],
-    escortServices: true,
-    badge: "Shemale"
-  },
-  {
-    id: 30,
-    name: "Exotic Luna",
-    specialty: "Sensual & Tantric Massage",
-    image: "https://media.base44.com/images/public/69bd7eac115462ac9ddb0ff1/607b4ee1a_a1.jpg",
-    secondaryImage: "https://media.base44.com/images/public/69bd7eac115462ac9ddb0ff1/e3d661e35_a2.jpg",
-    galleryImages: [
-      "https://media.base44.com/images/public/69bd7eac115462ac9ddb0ff1/915cc3c83_a3.jpg",
-      "https://media.base44.com/images/public/69bd7eac115462ac9ddb0ff1/9b852123a_a4.jpg",
+    bio: "Kinky is a confident, playful therapist and companion with a taste for latex, red heels and a little theatre. She works at the pressure you ask for, weaving high sensual body-to-body slides and an erotic lingam massage into the session, and she is equally at home as your dominant or your submissive. Safe, consensual play only, always with protection.",
+    expertise: [
+      "Sensual Massage",
+      "Nuru Massage",
+      "Body-to-Body",
+      "Lingam Massage",
+      "BDSM (Domination & Submission)",
+      "GFE"
     ],
-    bio: "Exotic Luna brings an enchanting presence and expert touch to every session, specialising in sensual and tantric massage experiences.",
-    expertise: ["Sensual Massage", "Tantric Massage", "Nuru Massage", "Swedish Massage"],
-    escortServices: true
-  },
+    escortServices: true,
+    badge: "New"
+  }
 ];
 
 // Slugs of disabled/removed therapists — used to redirect old URLs to /therapists
-export const disabledTherapistSlugs = ["sasha", "diamond", "candy", "bella"];
+export const disabledTherapistSlugs = [
+  "sasha", "diamond", "candy", "bella",
+  "victoria", "chantelle", "michelle", "stacy", "barbie-doll", "lollipop", "exotic-luna"
+];

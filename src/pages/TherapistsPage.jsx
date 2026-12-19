@@ -46,7 +46,7 @@ export default function TherapistsPage() {
 
       <div className="pt-16 bg-black min-h-screen">
         <div className="relative h-64 md:h-80 overflow-hidden">
-          <img src="https://raw.githubusercontent.com/ifoxhost/gentlemen-spa-deluxe/main/public/lovable-uploads/bd8b92f2-3250-44ef-b071-ee7e1f227f50.png"
+          <img src={therapists[0].image}
             alt="Our Expert Therapists" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-b from-black/70 to-black/90 flex items-center justify-center">
             <div className="text-center px-4">

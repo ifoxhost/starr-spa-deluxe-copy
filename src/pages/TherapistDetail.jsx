@@ -38,6 +38,8 @@ const serviceDescriptions = {
   "Therapeutic Massage": "Professional therapeutic treatment for muscle recovery and relief.",
   "Stress Relief": "Targeted relaxation techniques to dissolve tension.",
   "Body-to-Body": "Intimate full-body contact massage for ultimate sensory relaxation.",
+  "BDSM (Domination & Submission)": "Safe, consensual power play as your dominant or your submissive, always at your pace.",
+  "GFE": "Warm girlfriend experience: unhurried company, affection and protected play.",
 };
 
 function Lightbox({ images, index, name, onClose, onPrev, onNext }) {
@@ -272,6 +274,21 @@ export default function TherapistDetail() {
                   discretion, and sensual expertise. Every session is tailored to the individual client's needs.
                 </p>
               </div>
+
+              {/* Video */}
+              {therapist.video && (
+                <div>
+                  <h2 className="text-brand-500 text-xs uppercase tracking-widest mb-4">Video</h2>
+                  <video
+                    src={therapist.video}
+                    poster={therapist.image}
+                    controls
+                    playsInline
+                    preload="metadata"
+                    className="w-full rounded-xl border border-gray-800 bg-black"
+                  />
+                </div>
+              )}
 
               {/* Photo Gallery */}
               {allGalleryImages.length > 1 && (
