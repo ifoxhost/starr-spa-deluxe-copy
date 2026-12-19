@@ -75,7 +75,7 @@ export default function ServiceDetail() {
             name: "Starr Spa",
             telephone: "+27736181115",
             email: "info@starr-spa.co.za",
-            url: "https://starr-spa.co.za",
+            url: SITE_URL,
             address: {
               "@type": "PostalAddress",
               addressLocality: "Sandton",
