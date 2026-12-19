@@ -6,18 +6,28 @@ import Footer from "@/components/spa/Footer";
 import WhatsAppButton from "@/components/spa/WhatsAppButton";
 import { spaInfo } from "@/data/spaInfoData";
 import TherapistsGallerySection from "@/components/spa/TherapistsGallerySection";
+import { SITE_URL, BRAND, KEYWORDS, businessSchema, breadcrumbSchema } from "@/lib/seo";
 
 export default function ContactPage() {
   return (
     <>
       <Helmet>
-        <title>Contact & Book Your Session | Starr Spa Sandton</title>
-        <meta name="description" content="Call or WhatsApp Starr Spa on +27 73 618 1115 to book a massage or companion in Sandton, Johannesburg. Private studio, open seven days a week." />
-        <link rel="canonical" href="https://starr-spa.co.za/contact" />
-        <meta property="og:title" content="Contact & Book Your Session | Starr Spa Sandton" />
+        <title>Contact & Book a Massage in Sandton | Starr Spa</title>
+        <meta name="description" content="Call or WhatsApp Starr Spa on +27 73 618 1115 to book a massage or companion in Sandton City, Johannesburg. Private studio, open seven days a week." />
+        <meta name="keywords" content={KEYWORDS.contact} />
+        <meta name="robots" content="index, follow, max-image-preview:large" />
+        <link rel="canonical" href={`${SITE_URL}/contact`} />
+        <meta property="og:site_name" content={BRAND} />
+        <meta property="og:title" content="Contact & Book a Massage in Sandton | Starr Spa" />
         <meta property="og:description" content="Book a private massage or companion session at Starr Spa in Sandton. Call or WhatsApp +27 73 618 1115." />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://starr-spa.co.za/contact" />
+        <meta property="og:url" content={`${SITE_URL}/contact`} />
+        <meta name="twitter:card" content="summary_large_image" />
+        <script type="application/ld+json">{JSON.stringify(businessSchema)}</script>
+        <script type="application/ld+json">{JSON.stringify(breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Contact", path: "/contact" }
+        ]))}</script>
       </Helmet>
       <Navbar />
       <WhatsAppButton />

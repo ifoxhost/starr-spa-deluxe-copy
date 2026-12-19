@@ -9,6 +9,7 @@ import TherapistsGallerySection from "@/components/spa/TherapistsGallerySection"
 import { services } from "@/data/serviceData";
 import { therapists } from "@/data/therapistData";
 import { spaInfo } from "@/data/spaInfoData";
+import { SITE_URL, BRAND, KEYWORDS, breadcrumbSchema } from "@/lib/seo";
 
 const escortServices = services.filter(s => s.category === "escort");
 const escortTherapists = therapists.filter(t => t.escortServices);
@@ -17,15 +18,21 @@ export default function EscortServicesPage() {
   return (
     <>
       <Helmet>
-        <title>Escort & Companion Services in Sandton | Starr Spa</title>
-        <meta name="description" content="Discreet escort companionship in Sandton and Johannesburg for dinners, corporate functions and private occasions. Half day, full day and evening bookings from R3500." />
-        <link rel="canonical" href="https://starr-spa.co.za/escort-services" />
+        <title>Escort & Companion Services in Sandton | GFE Bookings | Starr Spa</title>
+        <meta name="description" content="Discreet escort and GFE companionship in Sandton and Johannesburg for dinners, corporate functions and private occasions. Half day, full day and evening bookings." />
+        <meta name="keywords" content={KEYWORDS.escorts} />
+        <meta name="robots" content="index, follow, max-image-preview:large" />
+        <link rel="canonical" href={`${SITE_URL}/escort-services`} />
+        <meta property="og:site_name" content={BRAND} />
         <meta property="og:title" content="Escort & Companion Services in Sandton | Starr Spa" />
         <meta property="og:description" content="Professional, discreet companionship for dinners, corporate events and private occasions across Sandton and Johannesburg." />
         <meta property="og:image" content={escortServices[0]?.image} />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://starr-spa.co.za/escort-services" />
+        <meta property="og:url" content={`${SITE_URL}/escort-services`} />
         <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Escort & Companion Services in Sandton | Starr Spa" />
+        <meta name="twitter:description" content="Discreet GFE and escort companionship in Sandton City, Johannesburg." />
+        <meta name="twitter:image" content={escortServices[0]?.image} />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Service",
@@ -33,14 +40,14 @@ export default function EscortServicesPage() {
           serviceType: "Escort and companion service",
           description: "Discreet escort companionship in Sandton and Johannesburg for dinners, corporate functions and private occasions.",
           image: escortServices[0]?.image,
-          url: "https://starr-spa.co.za/escort-services",
+          url: `${SITE_URL}/escort-services`,
           areaServed: "Sandton, Johannesburg, South Africa",
           provider: {
             "@type": "HealthAndBeautyBusiness",
             name: "Starr Spa",
             telephone: "+27736181115",
             email: "info@starr-spa.co.za",
-            url: "https://starr-spa.co.za"
+            url: SITE_URL
           },
           offers: {
             "@type": "Offer",
@@ -49,6 +56,10 @@ export default function EscortServicesPage() {
             availability: "https://schema.org/InStock"
           }
         })}</script>
+        <script type="application/ld+json">{JSON.stringify(breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Escort Services", path: "/escort-services" }
+        ]))}</script>
       </Helmet>
       <Navbar />
       <WhatsAppButton />

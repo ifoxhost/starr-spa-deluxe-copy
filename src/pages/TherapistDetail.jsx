@@ -9,6 +9,7 @@ import TherapistCard from "@/components/spa/TherapistCard";
 import { therapists, disabledTherapistSlugs } from "@/data/therapistData";
 import { services } from "@/data/serviceData";
 import { spaInfo } from "@/data/spaInfoData";
+import { SITE_URL, breadcrumbSchema } from "@/lib/seo";
 
 const expertiseToSlug = {
   "Swedish Massage": "swedish-massage",
@@ -146,7 +147,7 @@ export default function TherapistDetail() {
   }
 
   const therapistSlug = therapist.name.toLowerCase().replace(/\s+/g, "-");
-  const canonicalUrl = `https://starr-spa.co.za/therapists/${therapistSlug}`;
+  const canonicalUrl = `${SITE_URL}/therapists/${therapistSlug}`;
   const metaTitle = `${therapist.name} – Luxury Massage Therapist in Sandton | Starr Spa`;
   const metaDesc = `Book a session with ${therapist.name} at Starr Spa in Sandton. Specialising in ${therapist.specialty}. Expert in: ${therapist.expertise.join(", ")}.`;
 
@@ -193,6 +194,11 @@ export default function TherapistDetail() {
         <meta property="og:url" content={canonicalUrl} />
         <meta name="twitter:card" content="summary_large_image" />
         <script type="application/ld+json">{JSON.stringify(schemaJson)}</script>
+        <script type="application/ld+json">{JSON.stringify(breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Therapists", path: "/therapists" },
+          { name: therapist.name, path: `/therapists/${therapistSlug}` }
+        ]))}</script>
       </Helmet>
 
       <Navbar />

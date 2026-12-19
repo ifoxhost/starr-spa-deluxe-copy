@@ -4,11 +4,21 @@ import { Link } from "react-router-dom";
 import Navbar from "@/components/spa/Navbar";
 import Footer from "@/components/spa/Footer";
 import { services } from "@/data/serviceData";
+import { SITE_URL, KEYWORDS, breadcrumbSchema } from "@/lib/seo";
 
 export default function SitemapPage() {
   return (
     <>
-      <Helmet><title>Sitemap | Starr Spa</title></Helmet>
+      <Helmet>
+        <title>Sitemap | All Starr Spa Pages & Services</title>
+        <meta name="description" content="Every page on the Starr Spa site in one list: services and prices, therapists, escort and companion services, and contact details for our Sandton studio." />
+        <meta name="keywords" content={KEYWORDS.home} />
+        <link rel="canonical" href={`${SITE_URL}/sitemap`} />
+        <script type="application/ld+json">{JSON.stringify(breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Sitemap", path: "/sitemap" }
+        ]))}</script>
+      </Helmet>
       <Navbar />
       <div className="pt-16 bg-black min-h-screen">
         <div className="max-w-4xl mx-auto px-4 py-16">

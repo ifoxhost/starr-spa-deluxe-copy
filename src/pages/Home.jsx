@@ -10,6 +10,7 @@ import TherapistCard from "@/components/spa/TherapistCard";
 import { services } from "@/data/serviceData";
 import { therapists } from "@/data/therapistData";
 import { spaInfo } from "@/data/spaInfoData";
+import { SITE_URL, BRAND, KEYWORDS, businessSchema } from "@/lib/seo";
 
 const HERO_SLIDES = [
   "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/25387ee8092b4915ffb5ec6ffa0ab6e3_images.jpg",
@@ -37,37 +38,49 @@ export default function Home() {
   return (
     <>
       <Helmet>
-        <title>Starr Spa | Private Luxury Massage & Sensual Spa in Sandton</title>
-        <meta name="description" content="Escape to Starr Spa in Sandton for private Swedish, deep tissue, sensual, Nuru and tantric massage. Discreet luxury, open seven days. Book on WhatsApp: +27 73 618 1115." />
-        <link rel="canonical" href="https://starr-spa.co.za/" />
-        <meta property="og:title" content="Starr Spa | Private Luxury Massage & Sensual Spa in Sandton" />
-        <meta property="og:description" content="Private luxury massage and sensual spa treatments in Sandton, Johannesburg. Nuru, tantric, deep tissue and four-hands massage." />
+        <title>Starr Spa | Sensual & Nuru Massage in Sandton, Johannesburg</title>
+        <meta name="description" content="Private luxury massage studio in Sandton City. Sensual, Nuru, tantric, deep tissue and four-hands massage, plus discreet companions. Open 7 days, book on WhatsApp." />
+        <meta name="keywords" content={KEYWORDS.home} />
+        <meta name="robots" content="index, follow, max-image-preview:large" />
+        <link rel="canonical" href={`${SITE_URL}/`} />
+        <meta property="og:site_name" content={BRAND} />
+        <meta property="og:locale" content="en_ZA" />
+        <meta property="og:title" content="Starr Spa | Sensual & Nuru Massage in Sandton, Johannesburg" />
+        <meta property="og:description" content="Private luxury massage and sensual spa treatments in Sandton City. Nuru, tantric, deep tissue and four-hands massage with discreet companions." />
         <meta property="og:image" content={HERO_SLIDES[0]} />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://starr-spa.co.za/" />
+        <meta property="og:url" content={`${SITE_URL}/`} />
         <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Starr Spa | Sensual & Nuru Massage in Sandton" />
+        <meta name="twitter:description" content="Private luxury massage, Nuru and companion services in Sandton City, Johannesburg." />
+        <meta name="twitter:image" content={HERO_SLIDES[0]} />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
-          "@type": "HealthAndBeautyBusiness",
-          name: "Starr Spa",
-          description: "Private luxury massage studio in Sandton, Johannesburg offering Swedish, deep tissue, sensual, Nuru, tantric and four-hands massage.",
-          url: "https://starr-spa.co.za",
-          telephone: "+27736181115",
-          email: "info@starr-spa.co.za",
-          priceRange: "R400 - R3600",
-          image: HERO_SLIDES[0],
-          address: {
-            "@type": "PostalAddress",
-            addressLocality: "Sandton",
-            addressRegion: "Gauteng",
-            addressCountry: "ZA"
-          },
-          openingHoursSpecification: [
-            { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "09:00", closes: "21:00" },
-            { "@type": "OpeningHoursSpecification", dayOfWeek: "Saturday", opens: "10:00", closes: "20:00" },
-            { "@type": "OpeningHoursSpecification", dayOfWeek: "Sunday", opens: "10:00", closes: "18:00" }
-          ],
-          sameAs: [spaInfo.social.instagram, spaInfo.social.facebook]
+          "@graph": [
+            businessSchema,
+            {
+              "@type": "WebSite",
+              "@id": `${SITE_URL}/#website`,
+              name: BRAND,
+              url: SITE_URL,
+              inLanguage: "en-ZA",
+              publisher: { "@id": `${SITE_URL}/#business` }
+            },
+            {
+              "@type": "Service",
+              name: "Sensual, Nuru and therapeutic massage in Sandton",
+              serviceType: "Massage therapy",
+              url: `${SITE_URL}/services`,
+              provider: { "@id": `${SITE_URL}/#business` },
+              areaServed: "Sandton, Johannesburg, South Africa",
+              offers: {
+                "@type": "Offer",
+                priceCurrency: "ZAR",
+                price: "700",
+                availability: "https://schema.org/InStock"
+              }
+            }
+          ]
         })}</script>
       </Helmet>
       <Navbar />

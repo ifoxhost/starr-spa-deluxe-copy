@@ -7,6 +7,7 @@ import ServiceCard from "@/components/spa/ServiceCard";
 import PriceMenuSection from "@/components/spa/PriceMenuSection";
 import TherapistsGallerySection from "@/components/spa/TherapistsGallerySection";
 import { services, serviceCategories } from "@/data/serviceData";
+import { SITE_URL, BRAND, KEYWORDS, breadcrumbSchema } from "@/lib/seo";
 
 export default function ServicesPage() {
   const [activeCategory, setActiveCategory] = useState("all");
@@ -16,13 +17,21 @@ export default function ServicesPage() {
   return (
     <>
       <Helmet>
-        <title>Massage, Nuru & Grooming Services in Sandton | Starr Spa</title>
-        <meta name="description" content="Every Starr Spa treatment in one place: Swedish, deep tissue, sensual, reflexology, Nuru, four-hands massage, grooming and companion services in Sandton, Johannesburg." />
-        <link rel="canonical" href="https://starr-spa.co.za/services" />
-        <meta property="og:title" content="Massage, Nuru & Grooming Services in Sandton | Starr Spa" />
+        <title>Massage Menu & Prices in Sandton | Nuru, Sensual, 4 Hands | Starr Spa</title>
+        <meta name="description" content="The full Starr Spa menu with prices: Swedish, deep tissue, sensual, reflexology, Nuru and four-hands massage from R700, plus grooming and companion services in Sandton." />
+        <meta name="keywords" content={KEYWORDS.services} />
+        <meta name="robots" content="index, follow, max-image-preview:large" />
+        <link rel="canonical" href={`${SITE_URL}/services`} />
+        <meta property="og:site_name" content={BRAND} />
+        <meta property="og:title" content="Massage Menu & Prices in Sandton | Starr Spa" />
         <meta property="og:description" content="Explore the full Starr Spa menu of massages, Nuru rituals, grooming and companion services in Sandton, Johannesburg." />
+        <meta property="og:image" content={services[0].image} />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://starr-spa.co.za/services" />
+        <meta property="og:url" content={`${SITE_URL}/services`} />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Massage Menu & Prices in Sandton | Starr Spa" />
+        <meta name="twitter:description" content="Nuru, sensual, deep tissue and four-hands massage prices at Starr Spa, Sandton City." />
+        <meta name="twitter:image" content={services[0].image} />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "ItemList",
@@ -31,9 +40,13 @@ export default function ServicesPage() {
             "@type": "ListItem",
             position: i + 1,
             name: s.title,
-            url: `https://starr-spa.co.za/services/${s.title.toLowerCase().replace(/\s+/g, '-').replace(/\//g, '-').replace(/&/g, '-').replace(/[^\w-]/g, '').replace(/-+/g, '-')}`
+            url: `${SITE_URL}/services/${s.title.toLowerCase().replace(/\s+/g, '-').replace(/\//g, '-').replace(/&/g, '-').replace(/[^\w-]/g, '').replace(/-+/g, '-')}`
           }))
         })}</script>
+        <script type="application/ld+json">{JSON.stringify(breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Services", path: "/services" }
+        ]))}</script>
       </Helmet>
       <Navbar />
       <WhatsAppButton />

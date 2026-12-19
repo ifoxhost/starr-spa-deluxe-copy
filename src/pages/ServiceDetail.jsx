@@ -7,6 +7,7 @@ import Footer from "@/components/spa/Footer";
 import WhatsAppButton from "@/components/spa/WhatsAppButton";
 import { services, serviceCategories } from "@/data/serviceData";
 import { spaInfo } from "@/data/spaInfoData";
+import { SITE_URL, BRAND, KEYWORDS, breadcrumbSchema, faqSchema } from "@/lib/seo";
 
 export default function ServiceDetail() {
   const { slug } = useParams();
@@ -46,14 +47,19 @@ export default function ServiceDetail() {
   return (
     <>
       <Helmet>
-        <title>{service.title} in Sandton | Starr Spa</title>
+        <title>{`${service.title} in Sandton from ${service.price} | Starr Spa`}</title>
         <meta name="description" content={service.seoDescription || service.description} />
-        <link rel="canonical" href={`https://starr-spa.co.za/services/${slug}`} />
+        <meta name="keywords" content={`${service.title}, ${service.title} Sandton, ${service.title} price, ${category ? category.name + "," : ""} ${KEYWORDS.services}`} />
+        <meta name="robots" content="index, follow, max-image-preview:large" />
+        <link rel="canonical" href={`${SITE_URL}/services/${slug}`} />
+        <meta property="og:site_name" content={BRAND} />
         <meta property="og:title" content={`${service.title} in Sandton | Starr Spa`} />
         <meta property="og:description" content={service.seoDescription || service.description} />
         <meta property="og:image" content={service.image} />
         <meta property="og:type" content="article" />
-        <meta property="og:url" content={`https://starr-spa.co.za/services/${slug}`} />
+        <meta property="og:url" content={`${SITE_URL}/services/${slug}`} />
+        <meta name="twitter:title" content={`${service.title} in Sandton | Starr Spa`} />
+        <meta name="twitter:image" content={service.image} />
         <meta name="twitter:card" content="summary_large_image" />
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
@@ -62,7 +68,7 @@ export default function ServiceDetail() {
           serviceType: service.title,
           description: service.seoDescription || service.description,
           image: service.image,
-          url: `https://starr-spa.co.za/services/${slug}`,
+          url: `${SITE_URL}/services/${slug}`,
           areaServed: "Sandton, Johannesburg, South Africa",
           provider: {
             "@type": "HealthAndBeautyBusiness",
@@ -84,6 +90,12 @@ export default function ServiceDetail() {
             availability: "https://schema.org/InStock"
           }
         })}</script>
+        <script type="application/ld+json">{JSON.stringify(faqSchema(faqs))}</script>
+        <script type="application/ld+json">{JSON.stringify(breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Services", path: "/services" },
+          { name: service.title, path: `/services/${slug}` }
+        ]))}</script>
       </Helmet>
       <Navbar />
       <WhatsAppButton />

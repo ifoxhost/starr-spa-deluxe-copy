@@ -7,6 +7,7 @@ import Footer from "@/components/spa/Footer";
 import WhatsAppButton from "@/components/spa/WhatsAppButton";
 import { therapists } from "@/data/therapistData";
 import { spaInfo } from "@/data/spaInfoData";
+import { SITE_URL, BRAND, KEYWORDS, breadcrumbSchema } from "@/lib/seo";
 
 export default function TherapistsPage() {
   const [lightbox, setLightbox] = useState(null); // { therapistIndex, imageIndex }
@@ -38,8 +39,35 @@ export default function TherapistsPage() {
   return (
     <>
       <Helmet>
-        <title>Our Expert Therapists | Starr Spa</title>
-        <meta name="description" content="Meet our skilled massage therapists at Starr Spa, Sandton." />
+        <title>Our Therapists & Companions in Sandton | Starr Spa</title>
+        <meta name="description" content="Meet the Starr Spa therapists and companions in Sandton City. Browse profiles, photos, expertise and services, then book your favourite discreetly on WhatsApp." />
+        <meta name="keywords" content={KEYWORDS.therapists} />
+        <meta name="robots" content="index, follow, max-image-preview:large" />
+        <link rel="canonical" href={`${SITE_URL}/therapists`} />
+        <meta property="og:site_name" content={BRAND} />
+        <meta property="og:title" content="Our Therapists & Companions in Sandton | Starr Spa" />
+        <meta property="og:description" content="Browse the Starr Spa team: photos, specialties and services. Book discreetly on WhatsApp." />
+        <meta property="og:image" content={therapists[0].image} />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content={`${SITE_URL}/therapists`} />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:image" content={therapists[0].image} />
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          name: "Starr Spa therapists and companions",
+          itemListElement: therapists.map((t, i) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            name: t.name,
+            description: `${t.name} – ${t.specialty} at Starr Spa, Sandton`,
+            url: `${SITE_URL}/therapists/${t.name.toLowerCase().replace(/\s+/g, "-")}`
+          }))
+        })}</script>
+        <script type="application/ld+json">{JSON.stringify(breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Therapists", path: "/therapists" }
+        ]))}</script>
       </Helmet>
       <Navbar />
       <WhatsAppButton />
