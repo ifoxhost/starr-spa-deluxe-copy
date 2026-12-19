@@ -1,114 +1,143 @@
-const BASE = "https://raw.githubusercontent.com/ifoxhost/gentlemen-spa-deluxe/main/public/lovable-uploads";
+const IMG = {
+  swedish: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/90997987e0bbdcd0d6bc308aa2bcb906_erotic-massage-budapest-for-couples-how-it-can-bring-you-closer.webp",
+  deepTissue: "https://media.base44.com/images/public/6b2699cfb39dc370566309aa/f3a945c69f6777fe0b3dc790032dad4b_generated_image.png",
+  sensual: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/955ade5949acd1f83d134e226815101b_images2.jpg",
+  reflexology: "https://media.base44.com/images/public/6b2699cfb39dc370566309aa/1ff95d196a82c58b6af1eb9f7c39be43_generated_image.png",
+  tantric: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/18ac9a24aed707328572a9eaadfe6903_Nuru-Massage-Therapy.webp",
+  nuru: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/e9df882a4a9740128624dd0e1d694e6a_maxresdefault_2.jpg",
+  premiumNuru: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/66ebb3a9158c158e7d0f93f5c53fb70c_images6.jpg",
+  double: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/25387ee8092b4915ffb5ec6ffa0ab6e3_images.jpg",
+  wax: "https://media.base44.com/images/public/6b2699cfb39dc370566309aa/ff3ce5e134a82013bc903524bdd45246_generated_image.png",
+  manicure: "https://media.base44.com/images/public/6b2699cfb39dc370566309aa/4a570d77108474d1ec8401c5246d6b3e_generated_image.png",
+  pedicure: "https://media.base44.com/images/public/6b2699cfb39dc370566309aa/a4fdc2c43e80a54a4f6adf9d6bf58a62_generated_image.png",
+  escortIndividual: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/876010bc6753e3240fcd3079a482deae_Nuru-Cover.png",
+  escortIndividualAlt: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/c786ff56c70a60086451a7978b3e2b9e_images5.jpg",
+  escortCorporate: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/d35031d5afcb71bb8a594be01cf40ec7_Inline-image-3-3000x2000.webp",
+  escortCorporateAlt: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/5fcd027691254f333ca811eadef7026e_images4.jpg"
+};
 
 export const serviceCategories = [
-  { id: "massage", name: "Massage Services", slug: "massage-services", description: "Our core massage services" },
-  { id: "nuru", name: "Nuru Massage", slug: "nuru-massage", description: "Signature Nuru massage" },
-  { id: "double", name: "Double Massage (4 Hands)", slug: "double-massage", description: "Four hands luxury" },
-  { id: "escort", name: "Escort Services", slug: "escort-services", description: "Professional escort services" },
-  { id: "grooming", name: "Grooming & Waxing Services", slug: "grooming-services", description: "Professional grooming" }
+  { id: "massage", name: "Massage Services", slug: "massage-services", description: "Signature massages for tension, recovery and deep relaxation" },
+  { id: "nuru", name: "Nuru Massage", slug: "nuru-massage", description: "Our slippery, body-to-body signature ritual" },
+  { id: "double", name: "Double Massage (4 Hands)", slug: "double-massage", description: "Two therapists working in perfect sync" },
+  { id: "escort", name: "Escort Services", slug: "escort-services", description: "Discreet, elegant companionship for any occasion" },
+  { id: "grooming", name: "Grooming & Waxing Services", slug: "grooming-services", description: "Precision grooming in a private Sandton suite" }
 ];
 
 export const services = [
   {
     id: 1, title: "Swedish Massage",
-    description: "A gentle, relaxing massage that improves circulation and relieves muscle tension. Perfect for first-time clients and those seeking sensual stress relief.",
+    description: "Slow, flowing strokes with warm oil ease surface tension and quiet a busy mind. Our Swedish massage is the reset after a heavy month, blending gentle pressure with an unhurried, almost meditative rhythm in a private suite.",
+    seoDescription: "Relaxing Swedish massage in Sandton with warm oils and slow, flowing strokes. From R600 for 30 minutes. Book Starr Spa on WhatsApp today.",
     price: "R1000", duration: "60 min",
-    image: `${BASE}/6328f0ad-c370-4ae8-8f6f-bb3b6fde8afd.png`,
+    image: IMG.swedish,
     priceOptions: [{ duration: "30 min", price: "R600" }, { duration: "60 min", price: "R1000" }, { duration: "90 min", price: "R1400" }, { duration: "120 min", price: "R1800" }],
     category: "massage"
   },
   {
     id: 2, title: "Deep Tissue Massage",
-    description: "Targets the deeper layers of muscle and connective tissue to release chronic tension and pain. Ideal for those with specific problem areas.",
+    description: "Firm, deliberate pressure works through the deeper muscle layers to unlock knots in the back, shoulders and neck. Built for gym-goers, desk workers and anyone carrying tension a light massage simply cannot reach.",
+    seoDescription: "Deep tissue massage in Sandton for stubborn knots in the back, neck and shoulders. Firm, focused pressure from R600. Book with Starr Spa.",
     price: "R1000", duration: "60 min",
-    image: `${BASE}/a14e67d6-67b5-45cf-b014-893730bc5be1.png`,
+    image: IMG.deepTissue,
     priceOptions: [{ duration: "30 min", price: "R600" }, { duration: "60 min", price: "R1000" }, { duration: "90 min", price: "R1400" }, { duration: "120 min", price: "R1800" }],
     category: "massage"
   },
   {
     id: 3, title: "Sensual Massage",
-    description: "A sensual and deeply relaxing full-body massage designed to awaken the senses and release tension throughout the body for complete relaxation.",
+    description: "A slow-burning full-body massage that layers warm oils, feather-light touch and confident pressure to awaken the senses. For men who want real relaxation with an unmistakably sensual edge.",
+    seoDescription: "Sensual full-body massage in Sandton blending warm oils and slow, confident touch. Private and discreet, from R600. WhatsApp Starr Spa to book.",
     price: "R1000", duration: "60 min",
-    image: `${BASE}/00392451-ad16-4d82-b3a7-8a1d6db27068.png`,
+    image: IMG.sensual,
     priceOptions: [{ duration: "30 min", price: "R600" }, { duration: "60 min", price: "R1000" }, { duration: "90 min", price: "R1400" }, { duration: "120 min", price: "R1800" }],
     category: "massage"
   },
   {
     id: 4, title: "Reflexology",
-    description: "A therapeutic massage focusing on pressure points in the feet that correspond to different body organs and systems, promoting overall wellness.",
+    description: "Skilled thumbs map the pressure points of the feet to calm the nervous system and rebalance the whole body. A quiet, grounding session that leaves you lighter on your feet and clearer in the head.",
+    seoDescription: "Reflexology foot massage in Sandton to calm the nervous system and ease stress. Private sessions from R600 at Starr Spa, Johannesburg.",
     price: "R1000", duration: "60 min",
-    image: `${BASE}/24417c00-afe5-4564-ac5b-695479196f91.png`,
+    image: IMG.reflexology,
     priceOptions: [{ duration: "30 min", price: "R600" }, { duration: "60 min", price: "R1000" }, { duration: "90 min", price: "R1400" }, { duration: "120 min", price: "R1800" }],
     category: "massage"
   },
   {
     id: 6, title: "Lingam & Tantric Massage",
-    description: "A specialized therapeutic experience combining ancient tantric techniques with modern sensual approaches, focusing on releasing tension and promoting deep relaxation.",
+    description: "An unhurried tantric session combining breathwork, ritual touch and targeted lingam massage to release stored tension. Slow, respectful and completely private, always guided at your pace.",
+    seoDescription: "Tantric and lingam massage in Sandton: breathwork, ritual touch and deep release in a private suite. From R600, discreetly booked on WhatsApp.",
     price: "R1000", duration: "60 min",
-    image: `${BASE}/07386cc3-db62-43c3-88e6-543ff26f78df.png`,
+    image: IMG.tantric,
     priceOptions: [{ duration: "30 min", price: "R600" }, { duration: "60 min", price: "R1000" }, { duration: "90 min", price: "R1400" }, { duration: "120 min", price: "R1800" }],
     category: "massage"
   },
   {
     id: 5, title: "Nuru (Body on Body) Massage",
-    description: "Our signature Nuru massage is a unique Japanese technique using special gel for the ultimate sensual, full-body relaxation experience.",
+    description: "Our signature Japanese body-on-body massage uses a silky, ultra-slippery gel so your therapist glides seamlessly across every muscle. Warm, weightless and nothing like a standard spa menu item.",
+    seoDescription: "Authentic Nuru body-on-body massage in Sandton using warming gel and seamless full-body contact. Signature Starr Spa ritual from R600.",
     price: "R1000", duration: "60 min",
-    image: `${BASE}/fe524984-2e07-4963-a723-a38dea692d74.png`,
+    image: IMG.nuru,
     priceOptions: [{ duration: "30 min", price: "R600" }, { duration: "60 min", price: "R1000" }, { duration: "90 min", price: "R1400" }, { duration: "120 min", price: "R1800" }],
     category: "nuru"
   },
   {
     id: 15, title: "Premium Nuru Experience",
-    description: "An enhanced Nuru massage experience featuring premium gel, heated massage tables, and extended attention to detail for the most luxurious body-to-body relaxation.",
+    description: "The full Nuru ritual, extended: heated table, premium gel, low light and ninety uninterrupted minutes of body-to-body flow. Our most requested indulgence for guests who would rather not watch a clock.",
+    seoDescription: "Premium 90-minute Nuru experience in Sandton with heated table and premium gel. Starr Spa's most indulgent body-to-body ritual.",
     price: "R1400", duration: "90 min",
-    image: `${BASE}/0729f81f-7db4-4052-84e6-3d255d95cdf1.png`,
+    image: IMG.premiumNuru,
     priceOptions: [{ duration: "30 min", price: "R600" }, { duration: "60 min", price: "R1000" }, { duration: "90 min", price: "R1400" }, { duration: "120 min", price: "R1800" }],
     category: "nuru"
   },
   {
     id: 7, title: "Double Massage (4 Hands)",
-    description: "Experience the ultimate luxury with two therapists working in synchrony to provide a four-hands massage that doubles the relaxation and pleasure.",
+    description: "Two therapists, one rhythm. Four hands move in sync across your back, shoulders and legs for a layered sensation no single therapist can copy. Chosen for celebrations, milestones, or simply because you can.",
+    seoDescription: "Four-hands double massage in Sandton with two therapists working in sync. The ultimate luxury treatment at Starr Spa, from R1200.",
     price: "R2000", duration: "60 min",
-    image: `${BASE}/bd8b92f2-3250-44ef-b071-ee7e1f227f50.png`,
+    image: IMG.double,
     priceOptions: [{ duration: "30 min", price: "R1200" }, { duration: "60 min", price: "R2000" }, { duration: "90 min", price: "R2800" }, { duration: "120 min", price: "R3600" }],
     category: "double"
   },
   {
     id: 9, title: "Hollywood Wax / Body Shave",
-    description: "Professional grooming services including Hollywood wax and body shave for a smooth, clean feeling.",
+    description: "A precise, hygienic Hollywood wax and smooth body shave handled by an experienced grooming specialist. Warm wax, fresh linen and a private room make the whole appointment quicker and far more comfortable than you expect.",
+    seoDescription: "Hollywood wax and body shave for men in Sandton. Professional, hygienic grooming in a private suite at Starr Spa, 45 minutes for R600.",
     price: "R600", duration: "45 min",
-    image: `${BASE}/c2eab8ad-d4ea-4301-b082-1f622e5e3dc4.png`,
+    image: IMG.wax,
     category: "grooming"
   },
   {
     id: 10, title: "Manicure & Hand Massage",
-    description: "Pamper your hands with our luxurious manicure service that includes a relaxing hand massage to improve circulation and relieve tension.",
+    description: "Clean lines, healthy cuticles and a hand massage that melts away keyboard tension. A short, sharp grooming appointment that still feels like a proper treat.",
+    seoDescription: "Men's manicure with a relaxing hand massage in Sandton. Neat nails and softer hands in 45 minutes at Starr Spa for R400.",
     price: "R400", duration: "45 min",
-    image: `${BASE}/cab00f34-39ca-4abf-b8c4-c629e0f8abc3.png`,
+    image: IMG.manicure,
     category: "grooming"
   },
   {
     id: 11, title: "Pedicure & Foot Massage",
-    description: "Treat your feet to our premium pedicure service that includes a therapeutic foot massage to relieve stress and promote relaxation.",
+    description: "A warm soak, careful nail shaping and a firm foot massage that eases tired arches. Ideal after a long day on your feet or the day before a big occasion.",
+    seoDescription: "Men's pedicure with therapeutic foot massage in Sandton. Warm soak, neat nails and eased arches at Starr Spa for R600.",
     price: "R600", duration: "60 min",
-    image: `${BASE}/24417c00-afe5-4564-ac5b-695479196f91.png`,
+    image: IMG.pedicure,
     category: "grooming"
   },
   {
     id: 12, title: "Individual Escort Service",
-    description: "Professional companion for social events, dinners, and personal occasions. Our well-groomed escorts provide sophisticated companionship with discretion and class.",
+    description: "Elegant, well-briefed companionship for dinners, premieres, weddings and private occasions. Your companion arrives on time, dressed for the setting, and knows exactly when to be present and when to step back.",
+    seoDescription: "Discreet individual escort companionship in Sandton and Johannesburg for dinners, weddings and private occasions. Half day from R3500.",
     price: "R3500", duration: "Half Day (4h)",
-    image: `${BASE}/8b39c7fd-4b00-4cde-926b-f33af1cf82bd.png`,
-    secondaryImage: `${BASE}/11f6bdc4-583f-4a15-a240-b72c444fd0ed.png`,
+    image: IMG.escortIndividual,
+    secondaryImage: IMG.escortIndividualAlt,
     priceOptions: [{ duration: "Half Day (up to 4 hours)", price: "R3500" }, { duration: "Full Day (up to 8 hours)", price: "R6000" }, { duration: "Night Outing (from 7pm)", price: "R4000" }],
     category: "escort"
   },
   {
     id: 13, title: "Corporate Escort Service",
-    description: "Professional companionship for business meetings, corporate functions, and networking events with professionalism and business etiquette.",
+    description: "A polished companion for conferences, client dinners, gala evenings and networking events. Confident conversation, impeccable presentation and complete discretion, tailored to the tone of your engagement.",
+    seoDescription: "Corporate escort companionship in Sandton for conferences, client dinners and gala evenings. Professional, discreet, from R3500 per half day.",
     price: "R3500", duration: "Half Day (4h)",
-    image: `${BASE}/30308083-e70f-4df5-adcb-afaa895ac002.png`,
-    secondaryImage: `${BASE}/4c7ca2a3-30ff-48d9-a6bc-41a62d71d1d8.png`,
+    image: IMG.escortCorporate,
+    secondaryImage: IMG.escortCorporateAlt,
     priceOptions: [{ duration: "Half Day (up to 4 hours)", price: "R3500" }, { duration: "Full Day (up to 8 hours)", price: "R6000" }, { duration: "Night Outing (from 7pm)", price: "R4000" }],
     category: "escort"
   }

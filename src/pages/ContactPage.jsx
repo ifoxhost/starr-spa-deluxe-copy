@@ -11,8 +11,13 @@ export default function ContactPage() {
   return (
     <>
       <Helmet>
-        <title>Contact & Book | Starr Spa</title>
-        <meta name="description" content="Contact Starr Spa in Sandton, Johannesburg. Call or WhatsApp to book your session." />
+        <title>Contact & Book Your Session | Starr Spa Sandton</title>
+        <meta name="description" content="Call or WhatsApp Starr Spa on +27 73 618 1115 to book a massage or companion in Sandton, Johannesburg. Private studio, open seven days a week." />
+        <link rel="canonical" href="https://starr-spa.co.za/contact" />
+        <meta property="og:title" content="Contact & Book Your Session | Starr Spa Sandton" />
+        <meta property="og:description" content="Book a private massage or companion session at Starr Spa in Sandton. Call or WhatsApp +27 73 618 1115." />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://starr-spa.co.za/contact" />
       </Helmet>
       <Navbar />
       <WhatsAppButton />

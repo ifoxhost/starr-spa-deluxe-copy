@@ -37,8 +37,38 @@ export default function Home() {
   return (
     <>
       <Helmet>
-        <title>Starr Spa | Luxury Massage Sandton, Johannesburg</title>
-        <meta name="description" content="Premium luxury massage therapy in Sandton, Johannesburg. Swedish, Deep Tissue, Sensual, Nuru massage & more. Call +27 73 618 1115." />
+        <title>Starr Spa | Private Luxury Massage & Sensual Spa in Sandton</title>
+        <meta name="description" content="Escape to Starr Spa in Sandton for private Swedish, deep tissue, sensual, Nuru and tantric massage. Discreet luxury, open seven days. Book on WhatsApp: +27 73 618 1115." />
+        <link rel="canonical" href="https://starr-spa.co.za/" />
+        <meta property="og:title" content="Starr Spa | Private Luxury Massage & Sensual Spa in Sandton" />
+        <meta property="og:description" content="Private luxury massage and sensual spa treatments in Sandton, Johannesburg. Nuru, tantric, deep tissue and four-hands massage." />
+        <meta property="og:image" content={HERO_SLIDES[0]} />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://starr-spa.co.za/" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "HealthAndBeautyBusiness",
+          name: "Starr Spa",
+          description: "Private luxury massage studio in Sandton, Johannesburg offering Swedish, deep tissue, sensual, Nuru, tantric and four-hands massage.",
+          url: "https://starr-spa.co.za",
+          telephone: "+27736181115",
+          email: "info@starr-spa.co.za",
+          priceRange: "R400 - R3600",
+          image: HERO_SLIDES[0],
+          address: {
+            "@type": "PostalAddress",
+            addressLocality: "Sandton",
+            addressRegion: "Gauteng",
+            addressCountry: "ZA"
+          },
+          openingHoursSpecification: [
+            { "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], opens: "09:00", closes: "21:00" },
+            { "@type": "OpeningHoursSpecification", dayOfWeek: "Saturday", opens: "10:00", closes: "20:00" },
+            { "@type": "OpeningHoursSpecification", dayOfWeek: "Sunday", opens: "10:00", closes: "18:00" }
+          ],
+          sameAs: [spaInfo.social.instagram, spaInfo.social.facebook]
+        })}</script>
       </Helmet>
       <Navbar />
       <WhatsAppButton />

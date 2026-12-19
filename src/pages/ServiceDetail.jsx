@@ -46,8 +46,44 @@ export default function ServiceDetail() {
   return (
     <>
       <Helmet>
-        <title>{service.title} | Starr Spa</title>
-        <meta name="description" content={service.description} />
+        <title>{service.title} in Sandton | Starr Spa</title>
+        <meta name="description" content={service.seoDescription || service.description} />
+        <link rel="canonical" href={`https://starr-spa.co.za/services/${slug}`} />
+        <meta property="og:title" content={`${service.title} in Sandton | Starr Spa`} />
+        <meta property="og:description" content={service.seoDescription || service.description} />
+        <meta property="og:image" content={service.image} />
+        <meta property="og:type" content="article" />
+        <meta property="og:url" content={`https://starr-spa.co.za/services/${slug}`} />
+        <meta name="twitter:card" content="summary_large_image" />
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Service",
+          name: service.title,
+          serviceType: service.title,
+          description: service.seoDescription || service.description,
+          image: service.image,
+          url: `https://starr-spa.co.za/services/${slug}`,
+          areaServed: "Sandton, Johannesburg, South Africa",
+          provider: {
+            "@type": "HealthAndBeautyBusiness",
+            name: "Starr Spa",
+            telephone: "+27736181115",
+            email: "info@starr-spa.co.za",
+            url: "https://starr-spa.co.za",
+            address: {
+              "@type": "PostalAddress",
+              addressLocality: "Sandton",
+              addressRegion: "Gauteng",
+              addressCountry: "ZA"
+            }
+          },
+          offers: {
+            "@type": "Offer",
+            price: (service.price || "").replace("R", ""),
+            priceCurrency: "ZAR",
+            availability: "https://schema.org/InStock"
+          }
+        })}</script>
       </Helmet>
       <Navbar />
       <WhatsAppButton />

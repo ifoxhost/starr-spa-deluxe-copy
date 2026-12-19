@@ -17,8 +17,38 @@ export default function EscortServicesPage() {
   return (
     <>
       <Helmet>
-        <title>Escort Services | Starr Spa</title>
-        <meta name="description" content="Premium escort services in Sandton, Johannesburg. Professional, discreet companionship for social and corporate events." />
+        <title>Escort & Companion Services in Sandton | Starr Spa</title>
+        <meta name="description" content="Discreet escort companionship in Sandton and Johannesburg for dinners, corporate functions and private occasions. Half day, full day and evening bookings from R3500." />
+        <link rel="canonical" href="https://starr-spa.co.za/escort-services" />
+        <meta property="og:title" content="Escort & Companion Services in Sandton | Starr Spa" />
+        <meta property="og:description" content="Professional, discreet companionship for dinners, corporate events and private occasions across Sandton and Johannesburg." />
+        <meta property="og:image" content={escortServices[0]?.image} />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://starr-spa.co.za/escort-services" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Service",
+          name: "Starr Spa Escort & Companion Services",
+          serviceType: "Escort and companion service",
+          description: "Discreet escort companionship in Sandton and Johannesburg for dinners, corporate functions and private occasions.",
+          image: escortServices[0]?.image,
+          url: "https://starr-spa.co.za/escort-services",
+          areaServed: "Sandton, Johannesburg, South Africa",
+          provider: {
+            "@type": "HealthAndBeautyBusiness",
+            name: "Starr Spa",
+            telephone: "+27736181115",
+            email: "info@starr-spa.co.za",
+            url: "https://starr-spa.co.za"
+          },
+          offers: {
+            "@type": "Offer",
+            price: "3500",
+            priceCurrency: "ZAR",
+            availability: "https://schema.org/InStock"
+          }
+        })}</script>
       </Helmet>
       <Navbar />
       <WhatsAppButton />
@@ -35,7 +65,7 @@ export default function EscortServicesPage() {
             <p className="text-brand-500 text-sm uppercase tracking-widest mb-3">Premium Services</p>
             <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">Escort Services</h1>
             <p className="text-gray-300 text-lg mb-8">
-              Our premium escort services offer sophisticated companionship for various social and business occasions. Professional, discreet, and tailored to your needs.
+              Elegant companionship for dinners, corporate functions and private occasions across Sandton and Johannesburg. Punctual, discreet and matched to the setting, whether the night calls for boardroom polish or quiet charm.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <a href={`https://wa.me/${spaInfo.phoneRaw}`} target="_blank" rel="noreferrer"
@@ -56,9 +86,9 @@ export default function EscortServicesPage() {
             <h2 className="text-2xl font-bold text-white text-center mb-10">What Our Escort Services Include</h2>
             <div className="grid md:grid-cols-3 gap-6">
               {[
-                { icon: <Users className="w-8 h-8" />, title: "Social Events", desc: "Professional companions for dinners, parties, weddings, and social gatherings" },
-                { icon: <Briefcase className="w-8 h-8" />, title: "Corporate Functions", desc: "Companionship for business meetings, conferences, and networking events" },
-                { icon: <Calendar className="w-8 h-8" />, title: "Personal Companionship", desc: "Discreet, sophisticated companionship for personal outings and activities" },
+                { icon: <Users className="w-8 h-8" />, title: "Social Events", desc: "A poised companion for dinners, parties, weddings and premieres, briefed on the guest list and dress code" },
+                { icon: <Briefcase className="w-8 h-8" />, title: "Corporate Functions", desc: "Confident, well-presented company for conferences, client dinners and networking evenings" },
+                { icon: <Calendar className="w-8 h-8" />, title: "Personal Companionship", desc: "Quietly discreet company for private outings, travel and occasions where appearances matter" },
               ].map((f, i) => (
                 <div key={i} className="bg-gray-900 rounded-lg p-6 text-center border border-gray-800">
                   <div className="text-brand-500 flex justify-center mb-4">{f.icon}</div>

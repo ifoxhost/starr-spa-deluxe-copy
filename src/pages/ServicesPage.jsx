@@ -15,21 +15,37 @@ export default function ServicesPage() {
   return (
     <>
       <Helmet>
-        <title>Our Services | Starr Spa</title>
-        <meta name="description" content="Browse all premium massage and spa services at Starr Spa, Sandton." />
+        <title>Massage, Nuru & Grooming Services in Sandton | Starr Spa</title>
+        <meta name="description" content="Every Starr Spa treatment in one place: Swedish, deep tissue, sensual, reflexology, Nuru, four-hands massage, grooming and companion services in Sandton, Johannesburg." />
+        <link rel="canonical" href="https://starr-spa.co.za/services" />
+        <meta property="og:title" content="Massage, Nuru & Grooming Services in Sandton | Starr Spa" />
+        <meta property="og:description" content="Explore the full Starr Spa menu of massages, Nuru rituals, grooming and companion services in Sandton, Johannesburg." />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://starr-spa.co.za/services" />
+        <script type="application/ld+json">{JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          name: "Starr Spa treatments",
+          itemListElement: services.map((s, i) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            name: s.title,
+            url: `https://starr-spa.co.za/services/${s.title.toLowerCase().replace(/\s+/g, '-').replace(/\//g, '-').replace(/&/g, '-').replace(/[^\w-]/g, '').replace(/-+/g, '-')}`
+          }))
+        })}</script>
       </Helmet>
       <Navbar />
       <WhatsAppButton />
 
       <div className="pt-16 bg-black min-h-screen">
         <div className="relative h-64 md:h-80 overflow-hidden">
-          <img src="https://thegentlemenspa.co.za/lovable-uploads/a14e67d6-67b5-45cf-b014-893730bc5be1.png"
+          <img src={services[0].image}
             alt="Our Premium Services" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-b from-black/70 to-black/90 flex items-center justify-center">
             <div className="text-center px-4">
               <p className="text-brand-500 text-sm uppercase tracking-widest mb-3">What We Offer</p>
               <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">Our Premium Services</h1>
-              <p className="text-gray-300 text-lg">Tailored luxury experiences for the distinguished gentleman.</p>
+              <p className="text-gray-300 text-lg">Massage, Nuru rituals, grooming and companion services, all under one discreet roof.</p>
             </div>
           </div>
         </div>
