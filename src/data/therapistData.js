@@ -2,7 +2,24 @@ const KINKY = {
   maskRedHeels: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/6f5d51ec82912a4d58f59aa938c14c20_WhatsAppImage2026-12-13at163335.jpeg",
   maskBW: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/ff2d5d64ed36c04fb9f41f4f4c039d0e_WhatsAppImage2026-12-13at163334.jpeg",
   roses: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/007b0c37bb12a92bbc2b5e692c24007c_WhatsAppImage2026-12-13at163333.jpeg",
-  video: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/e1180088f4c8d1a9bf89a1226b53ea1e_WhatsAppVideo2026-12-13at163344.mp4"
+  videos: [
+    "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/e1180088f4c8d1a9bf89a1226b53ea1e_WhatsAppVideo2026-12-13at163344.mp4"
+  ]
+};
+
+const STARR = {
+  orangeChair: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/cc2972b62167bec13cdd7c655663b900_WhatsAppImage2026-12-13at1629311.jpeg",
+  orangeClose: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/254d608a28b792d92b38f883053eb71f_WhatsAppImage2026-12-13at162931.jpeg",
+  orangeStanding: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/f2058c58b48e93ed08014b8f044f8497_WhatsAppImage2026-12-13at1629322.jpeg",
+  orangeLegs: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/561cee8d6fda34681f08f30a4e3cbd53_WhatsAppImage2026-12-13at1629321.jpeg",
+  blueStanding: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/5844a764ecccc4f19f77e45bc35627eb_WhatsAppImage2026-12-13at162932.jpeg",
+  blueBack: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/f5272dfa4c927a6b54e754a2f4a3d8db_WhatsAppImage2026-12-13at1629331.jpeg",
+  blueBench: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/9f6a990357877956ef0921eaac115bc3_WhatsAppImage2026-12-13at162933.jpeg",
+  bunnyBack: "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/2f5d74f0447784e7cec6fbefe71a9389_WhatsAppImage2026-12-13at163333.jpeg",
+  videos: [
+    "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/9b687f15d3752e1f5d9948ec9cf980c2_WhatsAppVideo2026-12-13at162938.mp4",
+    "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/3ebb3b984a31addba3cf8a744816ff25_WhatsAppVideo2026-12-13at162937.mp4"
+  ]
 };
 
 const TODAY = {
@@ -21,7 +38,7 @@ export const therapists = [
     specialty: "Sensual, Nuru & BDSM",
     image: KINKY.maskRedHeels,
     secondaryImage: KINKY.maskBW,
-    video: KINKY.video,
+    videos: KINKY.videos,
     galleryImages: [
       KINKY.roses,
       KINKY.maskBW,
@@ -40,6 +57,32 @@ export const therapists = [
       "Lingam Massage",
       "BDSM (Domination & Submission)",
       "GFE"
+    ],
+    escortServices: true,
+    badge: "New"
+  },
+  {
+    id: 2,
+    name: "Starr",
+    specialty: "Sensual & GFE Companion",
+    image: STARR.orangeChair,
+    secondaryImage: STARR.blueStanding,
+    videos: STARR.videos,
+    galleryImages: [
+      STARR.orangeClose,
+      STARR.orangeStanding,
+      STARR.orangeLegs,
+      STARR.blueBack,
+      STARR.blueBench,
+      STARR.bunnyBack
+    ],
+    bio: "Starr is a statuesque, warm-hearted companion with a dancer's poise and a mischievous streak. She tailors every session to the mood of the evening, whether that is slow sensual body-to-body work behind closed doors or easy, affectionate GFE company for a dinner or a night out. Discreet, punctual and completely at ease in any setting.",
+    expertise: [
+      "Sensual Massage",
+      "Nuru Massage",
+      "Body-to-Body",
+      "GFE",
+      "Lingam Massage"
     ],
     escortServices: true,
     badge: "New"

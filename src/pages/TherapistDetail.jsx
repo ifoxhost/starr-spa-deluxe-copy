@@ -177,6 +177,8 @@ export default function TherapistDetail() {
     ...(therapist.galleryImages || [])
   ].filter(Boolean);
 
+  const therapistVideos = therapist.videos || (therapist.video ? [therapist.video] : []);
+
   return (
     <>
       <Helmet>
@@ -275,18 +277,25 @@ export default function TherapistDetail() {
                 </p>
               </div>
 
-              {/* Video */}
-              {therapist.video && (
+              {/* Videos */}
+              {therapistVideos.length > 0 && (
                 <div>
-                  <h2 className="text-brand-500 text-xs uppercase tracking-widest mb-4">Video</h2>
-                  <video
-                    src={therapist.video}
-                    poster={therapist.image}
-                    controls
-                    playsInline
-                    preload="metadata"
-                    className="w-full rounded-xl border border-gray-800 bg-black"
-                  />
+                  <h2 className="text-brand-500 text-xs uppercase tracking-widest mb-4">
+                    {therapistVideos.length > 1 ? "Videos" : "Video"}
+                  </h2>
+                  <div className="space-y-3">
+                    {therapistVideos.map((src, i) => (
+                      <video
+                        key={i}
+                        src={src}
+                        poster={therapist.image}
+                        controls
+                        playsInline
+                        preload="metadata"
+                        className="w-full rounded-xl border border-gray-800 bg-black"
+                      />
+                    ))}
+                  </div>
                 </div>
               )}
 
