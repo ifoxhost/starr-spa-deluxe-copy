@@ -184,8 +184,12 @@ export default function Home() {
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Meet Our Expert Therapists</h2>
             <p className="text-gray-400 max-w-xl mx-auto">Skilled, professional & dedicated to your ultimate relaxation. Click any therapist to view their full profile.</p>
           </div>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4 mb-10">
-            {therapists.map(t => <TherapistCard key={t.id} therapist={t} />)}
+          <div className="flex flex-wrap justify-center gap-4 mb-10">
+            {therapists.map(t => (
+              <div key={t.id} className="w-[calc(50%-0.5rem)] sm:w-[220px] lg:w-[240px]">
+                <TherapistCard therapist={t} />
+              </div>
+            ))}
           </div>
           <div className="text-center flex flex-wrap justify-center gap-4">
             <a href={`https://wa.me/${spaInfo.phoneRaw}`} target="_blank" rel="noreferrer"

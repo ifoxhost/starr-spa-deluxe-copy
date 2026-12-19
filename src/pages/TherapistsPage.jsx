@@ -58,9 +58,9 @@ export default function TherapistsPage() {
         </div>
 
         <div className="max-w-7xl mx-auto px-4 py-12">
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+          <div className="flex flex-wrap justify-center gap-4">
             {therapists.map((t, ti) => (
-              <div key={t.id} className="relative group rounded-lg overflow-hidden bg-gray-900">
+              <div key={t.id} className="relative group rounded-lg overflow-hidden bg-gray-900 w-[calc(50%-0.5rem)] sm:w-[220px] lg:w-[240px]">
                 <Link to={`/therapists/${t.name.toLowerCase()}`}>
                   <img src={t.image} alt={`${t.name} massage therapist Sandton`} className="w-full aspect-[3/4] object-cover group-hover:scale-105 transition-transform duration-300" />
                   <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent" />

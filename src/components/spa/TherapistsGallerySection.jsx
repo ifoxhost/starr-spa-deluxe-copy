@@ -12,9 +12,11 @@ export default function TherapistsGallerySection({ title = "Meet Our Therapists"
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">{title}</h2>
           <p className="text-gray-400 max-w-xl mx-auto text-sm">{subtitle}</p>
         </div>
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4 mb-10">
+        <div className="flex flex-wrap justify-center gap-4 mb-10">
           {therapists.map(t => (
-            <TherapistCard key={t.id} therapist={t} />
+            <div key={t.id} className="w-[calc(50%-0.5rem)] sm:w-[220px] lg:w-[240px]">
+              <TherapistCard therapist={t} />
+            </div>
           ))}
         </div>
         <div className="text-center">

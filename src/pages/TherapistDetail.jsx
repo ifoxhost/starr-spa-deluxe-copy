@@ -407,10 +407,14 @@ export default function TherapistDetail() {
               <p className="text-brand-500 text-xs uppercase tracking-widest mb-2">Our Team</p>
               <h2 className="text-2xl font-bold text-white">Meet Our Other Therapists</h2>
             </div>
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3">
+            <div className="flex flex-wrap justify-center gap-3">
               {therapists
                 .filter(t => t.name.toLowerCase() !== therapist.name.toLowerCase())
-                .map(t => <TherapistCard key={t.id} therapist={t} />)}
+                .map(t => (
+                  <div key={t.id} className="w-[calc(50%-0.375rem)] sm:w-[220px] lg:w-[240px]">
+                    <TherapistCard therapist={t} />
+                  </div>
+                ))}
             </div>
             <div className="text-center mt-8">
               <Link
