@@ -11,15 +11,15 @@ export default function ContactPage() {
   return (
     <>
       <Helmet>
-        <title>Contact & Book | The Gentlemen Spa</title>
-        <meta name="description" content="Contact The Gentlemen Spa in Sandton, Johannesburg. Call or WhatsApp to book your session." />
+        <title>Contact & Book | Starr Spa</title>
+        <meta name="description" content="Contact Starr Spa in Sandton, Johannesburg. Call or WhatsApp to book your session." />
       </Helmet>
       <Navbar />
       <WhatsAppButton />
 
       <div className="pt-16 bg-black min-h-screen">
         <div className="bg-gray-950 py-20 px-4 text-center">
-          <p className="text-yellow-500 text-sm uppercase tracking-widest mb-3">Get In Touch</p>
+          <p className="text-brand-500 text-sm uppercase tracking-widest mb-3">Get In Touch</p>
           <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">Contact & Book</h1>
           <p className="text-gray-400 max-w-xl mx-auto">Ready to experience luxury? Contact us to book your session or ask any questions.</p>
         </div>
@@ -43,12 +43,12 @@ export default function ContactPage() {
                 </a>
 
                 <a href={`tel:${spaInfo.phone}`}
-                  className="flex items-center gap-4 bg-yellow-500/10 border border-yellow-500/30 rounded-lg p-4 hover:bg-yellow-500/20 transition-colors">
-                  <div className="bg-yellow-500 p-3 rounded-full">
+                  className="flex items-center gap-4 bg-brand-500/10 border border-brand-500/30 rounded-lg p-4 hover:bg-brand-500/20 transition-colors">
+                  <div className="bg-brand-500 p-3 rounded-full">
                     <Phone className="w-6 h-6 text-black" />
                   </div>
                   <div>
-                    <p className="text-yellow-400 font-semibold">Call Us</p>
+                    <p className="text-brand-400 font-semibold">Call Us</p>
                     <p className="text-gray-300 text-sm">{spaInfo.phone}</p>
                     <p className="text-gray-500 text-xs mt-1">Direct booking</p>
                   </div>
@@ -72,7 +72,7 @@ export default function ContactPage() {
           <div className="space-y-6">
             <div className="bg-gray-900 rounded-xl p-6 border border-gray-800">
               <h2 className="text-white font-bold text-lg mb-4 flex items-center gap-2">
-                <MapPin className="w-5 h-5 text-yellow-500" /> Location
+                <MapPin className="w-5 h-5 text-brand-500" /> Location
               </h2>
               <p className="text-gray-400 mb-2">{spaInfo.location}</p>
               <p className="text-gray-500 text-sm">{spaInfo.note}</p>
@@ -80,7 +80,7 @@ export default function ContactPage() {
 
             <div className="bg-gray-900 rounded-xl p-6 border border-gray-800">
               <h2 className="text-white font-bold text-lg mb-4 flex items-center gap-2">
-                <Clock className="w-5 h-5 text-yellow-500" /> Opening Hours
+                <Clock className="w-5 h-5 text-brand-500" /> Opening Hours
               </h2>
               <div className="space-y-3">
                 {[
@@ -89,16 +89,16 @@ export default function ContactPage() {
                 ].map(([day, time]) => (
                   <div key={day} className="flex justify-between items-center border-b border-gray-800 pb-2 last:border-0">
                     <span className="text-gray-300 text-sm">{day}</span>
-                    <span className="text-yellow-500 font-medium text-sm">{time}</span>
+                    <span className="text-brand-500 font-medium text-sm">{time}</span>
                   </div>
                 ))}
               </div>
             </div>
 
-            <div className="bg-yellow-500 rounded-xl p-6 text-center">
+            <div className="bg-brand-500 rounded-xl p-6 text-center">
               <h3 className="text-black font-bold text-lg mb-2">Ready to Book?</h3>
               <p className="text-black/70 text-sm mb-4">WhatsApp is the fastest way to reach us and confirm your booking.</p>
-              <a href={`https://wa.me/${spaInfo.phoneRaw}?text=Hi, I'd like to book a session at The Gentlemen Spa.`}
+              <a href={`https://wa.me/${spaInfo.phoneRaw}?text=Hi, I'd like to book a session at Starr Spa.`}
                 target="_blank" rel="noreferrer"
                 className="bg-black text-white font-bold px-6 py-3 rounded hover:bg-gray-900 transition-colors inline-flex items-center gap-2">
                 <MessageCircle className="w-5 h-5" /> WhatsApp Now

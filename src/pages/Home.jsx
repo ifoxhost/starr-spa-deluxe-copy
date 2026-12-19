@@ -40,8 +40,8 @@ export default function Home() {
   return (
     <>
       <Helmet>
-        <title>The Gentlemen Spa | Luxury Massage Sandton, Johannesburg</title>
-        <meta name="description" content="Premium luxury massage therapy in Sandton, Johannesburg. Swedish, Deep Tissue, Sensual, Nuru massage & more. Call +27664074056." />
+        <title>Starr Spa | Luxury Massage Sandton, Johannesburg</title>
+        <meta name="description" content="Premium luxury massage therapy in Sandton, Johannesburg. Swedish, Deep Tissue, Sensual, Nuru massage & more. Call +27 73 618 1115." />
       </Helmet>
       <Navbar />
       <WhatsAppButton />
@@ -56,16 +56,16 @@ export default function Home() {
           <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black" />
         </div>
         <div className="relative text-center px-4 max-w-4xl mx-auto">
-          <p className="text-yellow-500 text-sm uppercase tracking-widest mb-4 font-medium">Sandton, Johannesburg</p>
+          <p className="text-brand-500 text-sm uppercase tracking-widest mb-4 font-medium">Sandton, Johannesburg</p>
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
-            The Gentlemen<br /><span className="text-yellow-500">Spa Deluxe</span>
+            Starr<br /><span className="text-brand-500">Spa</span>
           </h1>
           <p className="text-gray-300 text-lg md:text-xl mb-8 max-w-2xl mx-auto">
             Experience exclusive luxury massage therapy tailored for the distinguished gentleman.
           </p>
           <div className="flex flex-col sm:flex-row flex-wrap justify-center gap-4 w-full">
             <a href={`https://wa.me/${spaInfo.phoneRaw}`} target="_blank" rel="noreferrer"
-              className="bg-yellow-500 text-black font-bold px-6 py-4 rounded hover:bg-yellow-400 transition-colors flex items-center justify-center gap-2">
+              className="bg-brand-500 text-black font-bold px-6 py-4 rounded hover:bg-brand-400 transition-colors flex items-center justify-center gap-2">
               <MessageCircle className="w-5 h-5" /> Book via WhatsApp
             </a>
             <a href={`tel:${spaInfo.phone}`}
@@ -78,10 +78,10 @@ export default function Home() {
         <div className="absolute bottom-16 left-1/2 -translate-x-1/2 flex gap-2 z-10">
           {HERO_SLIDES.map((_, i) => (
             <button key={i} onClick={() => setHeroIndex(i)}
-              className={`rounded-full transition-all duration-300 ${i === heroIndex ? "bg-yellow-500 w-8 h-3" : "bg-white/40 w-3 h-3 hover:bg-white/60"}`} />
+              className={`rounded-full transition-all duration-300 ${i === heroIndex ? "bg-brand-500 w-8 h-3" : "bg-white/40 w-3 h-3 hover:bg-white/60"}`} />
           ))}
         </div>
-        <div className="absolute bottom-6 left-1/2 -translate-x-1/2 text-yellow-500 animate-bounce">
+        <div className="absolute bottom-6 left-1/2 -translate-x-1/2 text-brand-500 animate-bounce">
           <ChevronDown className="w-8 h-8" />
         </div>
       </section>
@@ -95,7 +95,7 @@ export default function Home() {
             { icon: <Clock className="w-6 h-6" />, label: "Open 7 Days" },
             { icon: <MapPin className="w-6 h-6" />, label: "Sandton CBD" },
           ].map((b, i) => (
-            <div key={i} className="flex flex-col items-center gap-2 text-yellow-500">
+            <div key={i} className="flex flex-col items-center gap-2 text-brand-500">
               {b.icon}
               <span className="text-gray-300 text-sm font-medium">{b.label}</span>
             </div>
@@ -107,25 +107,25 @@ export default function Home() {
       <section className="bg-black py-20 px-4">
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
           <div>
-            <p className="text-yellow-500 text-sm uppercase tracking-widest mb-3">About Us</p>
+            <p className="text-brand-500 text-sm uppercase tracking-widest mb-3">About Us</p>
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">Experience True Luxury</h2>
             <p className="text-gray-400 leading-relaxed mb-6">
-              At The Gentlemen Spa, we understand the modern gentleman's need for relaxation and rejuvenation. Our premium massage services are designed to provide an exceptional experience that combines therapeutic benefits with unparalleled luxury.
+              At Starr Spa, we understand the modern gentleman's need for relaxation and rejuvenation. Our premium massage services are designed to provide an exceptional experience that combines therapeutic benefits with unparalleled luxury.
             </p>
             <ul className="space-y-3 mb-8">
               {["Expert therapists with years of specialized training", "Premium oils and therapeutic products", "Private luxury treatment rooms", "Personalized service tailored to your preferences"].map((item, i) => (
                 <li key={i} className="flex items-start gap-3 text-gray-300">
-                  <span className="text-yellow-500 mt-1">✓</span> {item}
+                  <span className="text-brand-500 mt-1">✓</span> {item}
                 </li>
               ))}
             </ul>
-            <Link to="/services" className="bg-yellow-500 text-black font-bold px-6 py-3 rounded hover:bg-yellow-400 transition-colors inline-block">
+            <Link to="/services" className="bg-brand-500 text-black font-bold px-6 py-3 rounded hover:bg-brand-400 transition-colors inline-block">
               Discover Our Services
             </Link>
           </div>
-          <div className="rounded-lg overflow-hidden shadow-2xl shadow-yellow-500/10">
+          <div className="rounded-lg overflow-hidden shadow-2xl shadow-brand-500/10">
             <img src="https://raw.githubusercontent.com/ifoxhost/gentlemen-spa-deluxe/main/public/lovable-uploads/889c127e-288f-4b6e-9137-934afaf4324b.png"
-              alt="Premium massage therapy at The Gentlemen Spa" className="w-full h-80 object-cover" />
+              alt="Premium massage therapy at Starr Spa" className="w-full h-80 object-cover" />
           </div>
         </div>
       </section>
@@ -134,7 +134,7 @@ export default function Home() {
       <section className="bg-gray-950 py-20 px-4">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
-            <p className="text-yellow-500 text-sm uppercase tracking-widest mb-3">What We Offer</p>
+            <p className="text-brand-500 text-sm uppercase tracking-widest mb-3">What We Offer</p>
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Our Premium Services</h2>
             <p className="text-gray-400 max-w-2xl mx-auto">Featuring our signature Nuru Massage — a unique Japanese technique using special gel for the ultimate sensual, full-body relaxation experience.</p>
           </div>
@@ -142,7 +142,7 @@ export default function Home() {
             {featured.map(s => <ServiceCard key={s.id} {...s} />)}
           </div>
           <div className="text-center">
-            <Link to="/services" className="border border-yellow-500 text-yellow-500 font-semibold px-8 py-3 rounded hover:bg-yellow-500 hover:text-black transition-colors inline-block">
+            <Link to="/services" className="border border-brand-500 text-brand-500 font-semibold px-8 py-3 rounded hover:bg-brand-500 hover:text-black transition-colors inline-block">
               View All Services
             </Link>
           </div>
@@ -153,7 +153,7 @@ export default function Home() {
       <section className="bg-black py-20 px-4">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-10">
-            <p className="text-yellow-500 text-sm uppercase tracking-widest mb-3">Our Team</p>
+            <p className="text-brand-500 text-sm uppercase tracking-widest mb-3">Our Team</p>
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Meet Our Expert Therapists</h2>
             <p className="text-gray-400 max-w-xl mx-auto">Skilled, professional & dedicated to your ultimate relaxation. Click any therapist to view their full profile.</p>
           </div>
@@ -162,10 +162,10 @@ export default function Home() {
           </div>
           <div className="text-center flex flex-wrap justify-center gap-4">
             <a href={`https://wa.me/${spaInfo.phoneRaw}`} target="_blank" rel="noreferrer"
-              className="bg-yellow-500 text-black font-bold px-6 py-3 rounded hover:bg-yellow-400 transition-colors flex items-center gap-2">
+              className="bg-brand-500 text-black font-bold px-6 py-3 rounded hover:bg-brand-400 transition-colors flex items-center gap-2">
               <MessageCircle className="w-5 h-5" /> WhatsApp Us
             </a>
-            <Link to="/therapists" className="border border-yellow-500 text-yellow-500 font-semibold px-6 py-3 rounded hover:bg-yellow-500 hover:text-black transition-colors">
+            <Link to="/therapists" className="border border-brand-500 text-brand-500 font-semibold px-6 py-3 rounded hover:bg-brand-500 hover:text-black transition-colors">
               View All Therapists
             </Link>
           </div>
@@ -176,13 +176,13 @@ export default function Home() {
       <section className="bg-gray-950 py-20 px-4">
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
-            <p className="text-yellow-500 text-sm uppercase tracking-widest mb-3">Reviews</p>
+            <p className="text-brand-500 text-sm uppercase tracking-widest mb-3">Reviews</p>
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">What Our Clients Say</h2>
           </div>
           <div className="grid md:grid-cols-3 gap-6">
             {testimonials.map((t, i) => (
               <div key={i} className="bg-gray-900 rounded-lg p-6 border border-gray-800">
-                <div className="flex text-yellow-500 mb-4">
+                <div className="flex text-brand-500 mb-4">
                   {Array.from({ length: t.rating }).map((_, j) => <Star key={j} className="w-4 h-4 fill-current" />)}
                 </div>
                 <p className="text-gray-300 text-sm leading-relaxed mb-4 italic">"{t.text}"</p>
@@ -197,7 +197,7 @@ export default function Home() {
       </section>
 
       {/* CTA */}
-      <section className="bg-yellow-500 py-16 px-4">
+      <section className="bg-brand-500 py-16 px-4">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="text-3xl font-bold text-black mb-4">Ready to Experience Luxury?</h2>
           <p className="text-black/70 mb-8">Book your session today and indulge in the ultimate relaxation experience.</p>
@@ -207,7 +207,7 @@ export default function Home() {
               <MessageCircle className="w-5 h-5" /> Book via WhatsApp
             </a>
             <a href={`tel:${spaInfo.phone}`}
-              className="border-2 border-black text-black font-bold px-8 py-4 rounded hover:bg-black hover:text-yellow-500 transition-colors flex items-center gap-2">
+              className="border-2 border-black text-black font-bold px-8 py-4 rounded hover:bg-black hover:text-brand-500 transition-colors flex items-center gap-2">
               <Phone className="w-5 h-5" /> {spaInfo.phone}
             </a>
           </div>

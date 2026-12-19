@@ -17,7 +17,7 @@ export default function EscortServicesPage() {
   return (
     <>
       <Helmet>
-        <title>Gentlemen Escort Services | The Gentlemen Spa</title>
+        <title>Escort Services | Starr Spa</title>
         <meta name="description" content="Premium escort services in Sandton, Johannesburg. Professional, discreet companionship for social and corporate events." />
       </Helmet>
       <Navbar />
@@ -32,14 +32,14 @@ export default function EscortServicesPage() {
             <div className="absolute inset-0 bg-gradient-to-b from-black/60 to-black" />
           </div>
           <div className="relative max-w-3xl mx-auto text-center">
-            <p className="text-yellow-500 text-sm uppercase tracking-widest mb-3">Premium Services</p>
-            <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">Gentlemen Escort Services</h1>
+            <p className="text-brand-500 text-sm uppercase tracking-widest mb-3">Premium Services</p>
+            <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">Escort Services</h1>
             <p className="text-gray-300 text-lg mb-8">
               Our premium escort services offer sophisticated companionship for various social and business occasions. Professional, discreet, and tailored to your needs.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <a href={`https://wa.me/${spaInfo.phoneRaw}`} target="_blank" rel="noreferrer"
-                className="bg-yellow-500 text-black font-bold px-8 py-4 rounded hover:bg-yellow-400 transition-colors flex items-center gap-2">
+                className="bg-brand-500 text-black font-bold px-8 py-4 rounded hover:bg-brand-400 transition-colors flex items-center gap-2">
                 <MessageCircle className="w-5 h-5" /> Book via WhatsApp
               </a>
               <a href={`tel:${spaInfo.phone}`}
@@ -61,7 +61,7 @@ export default function EscortServicesPage() {
                 { icon: <Calendar className="w-8 h-8" />, title: "Personal Companionship", desc: "Discreet, sophisticated companionship for personal outings and activities" },
               ].map((f, i) => (
                 <div key={i} className="bg-gray-900 rounded-lg p-6 text-center border border-gray-800">
-                  <div className="text-yellow-500 flex justify-center mb-4">{f.icon}</div>
+                  <div className="text-brand-500 flex justify-center mb-4">{f.icon}</div>
                   <h3 className="text-white font-semibold mb-2">{f.title}</h3>
                   <p className="text-gray-400 text-sm">{f.desc}</p>
                 </div>
@@ -87,7 +87,7 @@ export default function EscortServicesPage() {
             <div className="bg-gray-900 rounded-xl overflow-hidden border border-gray-800">
               <table className="w-full">
                 <thead>
-                  <tr className="bg-yellow-500 text-black">
+                  <tr className="bg-brand-500 text-black">
                     <th className="p-4 text-left font-bold">Duration</th>
                     <th className="p-4 text-left font-bold">Description</th>
                     <th className="p-4 text-right font-bold">Price</th>
@@ -98,7 +98,7 @@ export default function EscortServicesPage() {
                     <tr key={d} className="text-gray-300">
                       <td className="p-4 font-medium text-white">{d}</td>
                       <td className="p-4 text-gray-400 text-sm">{desc}</td>
-                      <td className="p-4 text-right text-yellow-500 font-bold">{p}</td>
+                      <td className="p-4 text-right text-brand-500 font-bold">{p}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -116,7 +116,7 @@ export default function EscortServicesPage() {
             <h2 className="text-2xl font-bold text-white mb-6">Booking Information</h2>
             <div className="grid md:grid-cols-2 gap-6 mb-8">
               <div>
-                <h3 className="text-yellow-500 font-semibold mb-3">Booking Policy</h3>
+                <h3 className="text-brand-500 font-semibold mb-3">Booking Policy</h3>
                 <ul className="space-y-2 text-gray-400 text-sm">
                   <li>• All bookings must be made at least 24 hours in advance</li>
                   <li>• A 50% deposit is required to confirm your booking</li>
@@ -125,17 +125,17 @@ export default function EscortServicesPage() {
                 </ul>
               </div>
               <div>
-                <h3 className="text-yellow-500 font-semibold mb-3">Discretion Policy</h3>
+                <h3 className="text-brand-500 font-semibold mb-3">Discretion Policy</h3>
                 <p className="text-gray-400 text-sm">We prioritize your privacy and maintain strict confidentiality regarding all client interactions. Our escorts are trained to maintain professional discretion at all times.</p>
               </div>
             </div>
             <div className="flex flex-wrap gap-4">
               <a href={`https://wa.me/${spaInfo.phoneRaw}`} target="_blank" rel="noreferrer"
-                className="bg-yellow-500 text-black font-bold px-6 py-3 rounded hover:bg-yellow-400 transition-colors flex items-center gap-2">
+                className="bg-brand-500 text-black font-bold px-6 py-3 rounded hover:bg-brand-400 transition-colors flex items-center gap-2">
                 <MessageCircle className="w-5 h-5" /> Book via WhatsApp
               </a>
               <a href={`tel:${spaInfo.phone}`}
-                className="border border-gray-600 text-white font-semibold px-6 py-3 rounded hover:border-yellow-500 hover:text-yellow-500 transition-colors flex items-center gap-2">
+                className="border border-gray-600 text-white font-semibold px-6 py-3 rounded hover:border-brand-500 hover:text-brand-500 transition-colors flex items-center gap-2">
                 <Phone className="w-5 h-5" /> Call to Book
               </a>
             </div>

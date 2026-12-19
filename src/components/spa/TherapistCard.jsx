@@ -5,7 +5,7 @@ import { Eye } from "lucide-react";
 const TherapistCard = ({ therapist }) => {
   const slug = therapist.name.toLowerCase();
   return (
-    <div className="relative group rounded-xl overflow-hidden bg-gray-900 border border-gray-800 hover:border-yellow-500/40 transition-colors">
+    <div className="relative group rounded-xl overflow-hidden bg-gray-900 border border-gray-800 hover:border-brand-500/40 transition-colors">
       <div className="aspect-[3/4] overflow-hidden">
         <img
           src={therapist.image}
@@ -21,10 +21,10 @@ const TherapistCard = ({ therapist }) => {
             <span className="text-xs bg-pink-600 text-white font-semibold px-2 py-0.5 rounded-full">{therapist.badge}</span>
           )}
         </div>
-        <p className="text-yellow-500 text-xs mb-3">{therapist.specialty}</p>
+        <p className="text-brand-500 text-xs mb-3">{therapist.specialty}</p>
         <Link
           to={`/therapists/${slug}`}
-          className="flex items-center gap-1.5 text-xs bg-yellow-500 text-black font-bold px-3 py-1.5 rounded hover:bg-yellow-400 transition-colors w-fit"
+          className="flex items-center gap-1.5 text-xs bg-brand-500 text-black font-bold px-3 py-1.5 rounded hover:bg-brand-400 transition-colors w-fit"
         >
           <Eye className="w-3 h-3" /> View Profile
         </Link>

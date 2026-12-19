@@ -69,11 +69,11 @@ function Lightbox({ images, index, name, onClose, onPrev, onNext }) {
         <div className="flex justify-between px-6 py-4 flex-shrink-0" onClick={e => e.stopPropagation()}>
           <button
             onClick={onPrev}
-            className="bg-gray-800 text-white px-6 py-3 rounded-full text-xl font-bold hover:bg-yellow-500 hover:text-black transition-colors"
+            className="bg-gray-800 text-white px-6 py-3 rounded-full text-xl font-bold hover:bg-brand-500 hover:text-black transition-colors"
           >‹ Prev</button>
           <button
             onClick={onNext}
-            className="bg-gray-800 text-white px-6 py-3 rounded-full text-xl font-bold hover:bg-yellow-500 hover:text-black transition-colors"
+            className="bg-gray-800 text-white px-6 py-3 rounded-full text-xl font-bold hover:bg-brand-500 hover:text-black transition-colors"
           >Next ›</button>
         </div>
       )}
@@ -87,7 +87,7 @@ function GalleryScroller({ images, name }) {
   return (
     <>
       <div>
-        <h2 className="text-yellow-500 text-xs uppercase tracking-widest mb-4">Photo Gallery</h2>
+        <h2 className="text-brand-500 text-xs uppercase tracking-widest mb-4">Photo Gallery</h2>
         {/* Horizontally scrollable row, touch-friendly */}
         <div
           className="flex gap-3 pb-3"
@@ -97,7 +97,7 @@ function GalleryScroller({ images, name }) {
             <button
               key={i}
               onClick={() => setLightboxIndex(i)}
-              className="flex-shrink-0 rounded-xl overflow-hidden border border-gray-800 hover:border-yellow-500/50 transition-colors"
+              className="flex-shrink-0 rounded-xl overflow-hidden border border-gray-800 hover:border-brand-500/50 transition-colors"
               style={{ width: 120, height: 160 }}
             >
               <img
@@ -144,9 +144,9 @@ export default function TherapistDetail() {
   }
 
   const therapistSlug = therapist.name.toLowerCase().replace(/\s+/g, "-");
-  const canonicalUrl = `https://thegentlemenspa.co.za/therapists/${therapistSlug}`;
-  const metaTitle = `${therapist.name} – Luxury Massage Therapist in Sandton | The Gentlemen Spa`;
-  const metaDesc = `Book a session with ${therapist.name} at The Gentlemen Spa in Sandton. Specialising in ${therapist.specialty}. Expert in: ${therapist.expertise.join(", ")}.`;
+  const canonicalUrl = `https://starr-spa.co.za/therapists/${therapistSlug}`;
+  const metaTitle = `${therapist.name} – Luxury Massage Therapist in Sandton | Starr Spa`;
+  const metaDesc = `Book a session with ${therapist.name} at Starr Spa in Sandton. Specialising in ${therapist.specialty}. Expert in: ${therapist.expertise.join(", ")}.`;
 
   const schemaJson = {
     "@context": "https://schema.org",
@@ -157,7 +157,7 @@ export default function TherapistDetail() {
     "image": therapist.image,
     "worksFor": {
       "@type": "LocalBusiness",
-      "name": "The Gentlemen Spa",
+      "name": "Starr Spa",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Sandton",
@@ -200,7 +200,7 @@ export default function TherapistDetail() {
         <div className="px-4 pt-4 pb-2">
           <Link
             to="/therapists"
-            className="inline-flex items-center gap-1 text-gray-400 hover:text-yellow-500 transition-colors text-sm"
+            className="inline-flex items-center gap-1 text-gray-400 hover:text-brand-500 transition-colors text-sm"
           >
             <ArrowLeft className="w-4 h-4" /> All Therapists
           </Link>
@@ -212,7 +212,7 @@ export default function TherapistDetail() {
 
             {/* Profile card */}
             <div className="w-full lg:w-72 lg:flex-shrink-0 lg:sticky lg:top-24">
-              <div className="bg-gray-900 rounded-2xl overflow-hidden border border-yellow-500/20">
+              <div className="bg-gray-900 rounded-2xl overflow-hidden border border-brand-500/20">
                 {/* Profile image: fixed height on mobile, no overflow */}
                 <div className="w-full overflow-hidden" style={{ height: 280 }}>
                   <img
@@ -229,14 +229,14 @@ export default function TherapistDetail() {
                       <span className="text-xs bg-pink-600 text-white font-semibold px-2 py-0.5 rounded-full">{therapist.badge}</span>
                     )}
                   </div>
-                  <p className="text-yellow-500 text-sm mb-3">{therapist.specialty}</p>
+                  <p className="text-brand-500 text-sm mb-3">{therapist.specialty}</p>
                   <div className="flex gap-1 mb-3">
                     {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="w-4 h-4 fill-yellow-500 text-yellow-500" />
+                      <Star key={i} className="w-4 h-4 fill-brand-500 text-brand-500" />
                     ))}
                   </div>
                   {therapist.escortServices && (
-                    <span className="inline-block bg-yellow-500/10 border border-yellow-500/30 text-yellow-400 text-xs px-3 py-1 rounded-full mb-4">
+                    <span className="inline-block bg-brand-500/10 border border-brand-500/30 text-brand-400 text-xs px-3 py-1 rounded-full mb-4">
                       ✦ Escort Services Available
                     </span>
                   )}
@@ -244,13 +244,13 @@ export default function TherapistDetail() {
                     <a
                       href={`https://wa.me/${spaInfo.phoneRaw}?text=Hi, I'd like to book a session with ${therapist.name}`}
                       target="_blank" rel="noreferrer"
-                      className="w-full bg-yellow-500 text-black font-bold py-3 rounded-lg flex items-center justify-center gap-2 hover:bg-yellow-400 transition-colors text-sm"
+                      className="w-full bg-brand-500 text-black font-bold py-3 rounded-lg flex items-center justify-center gap-2 hover:bg-brand-400 transition-colors text-sm"
                     >
                       <MessageCircle className="w-4 h-4" /> Book via WhatsApp
                     </a>
                     <a
                       href={`tel:${spaInfo.phone}`}
-                      className="w-full border border-gray-600 text-white font-semibold py-3 rounded-lg flex items-center justify-center gap-2 hover:border-yellow-500 hover:text-yellow-500 transition-colors text-sm"
+                      className="w-full border border-gray-600 text-white font-semibold py-3 rounded-lg flex items-center justify-center gap-2 hover:border-brand-500 hover:text-brand-500 transition-colors text-sm"
                     >
                       <Phone className="w-4 h-4" /> {spaInfo.phone}
                     </a>
@@ -264,11 +264,11 @@ export default function TherapistDetail() {
 
               {/* About */}
               <div>
-                <p className="text-yellow-500 text-xs uppercase tracking-widest mb-1">About {therapist.name}</p>
+                <p className="text-brand-500 text-xs uppercase tracking-widest mb-1">About {therapist.name}</p>
                 <h2 className="text-2xl font-bold text-white mb-3">Meet {therapist.name}</h2>
                 <p className="text-gray-300 leading-relaxed">{therapist.bio}</p>
                 <p className="text-gray-400 leading-relaxed mt-3 text-sm">
-                  Based at The Gentlemen Spa in Sandton, Johannesburg, {therapist.name} delivers an unmatched level of care,
+                  Based at Starr Spa in Sandton, Johannesburg, {therapist.name} delivers an unmatched level of care,
                   discretion, and sensual expertise. Every session is tailored to the individual client's needs.
                 </p>
               </div>
@@ -280,12 +280,12 @@ export default function TherapistDetail() {
 
               {/* Expertise */}
               <div>
-                <h2 className="text-yellow-500 text-xs uppercase tracking-widest mb-4">Areas of Expertise</h2>
+                <h2 className="text-brand-500 text-xs uppercase tracking-widest mb-4">Areas of Expertise</h2>
                 <div className="grid sm:grid-cols-2 gap-3">
                   {therapist.expertise.map((skill) => (
                     <div key={skill} className="bg-gray-900 border border-gray-800 rounded-xl p-4">
                       <div className="flex items-start gap-3">
-                        <CheckCircle className="w-5 h-5 text-yellow-500 flex-shrink-0 mt-0.5" />
+                        <CheckCircle className="w-5 h-5 text-brand-500 flex-shrink-0 mt-0.5" />
                         <div className="min-w-0">
                           <p className="text-white font-semibold text-sm">{skill}</p>
                           <p className="text-gray-400 text-xs mt-1 leading-relaxed">
@@ -300,7 +300,7 @@ export default function TherapistDetail() {
 
               {/* Services */}
               <div>
-                <h2 className="text-yellow-500 text-xs uppercase tracking-widest mb-4">Services Offered</h2>
+                <h2 className="text-brand-500 text-xs uppercase tracking-widest mb-4">Services Offered</h2>
                 <div className="space-y-2">
                   {therapist.expertise
                     .filter(e => expertiseToSlug[e])
@@ -313,15 +313,15 @@ export default function TherapistDetail() {
                         <Link
                           key={skill}
                           to={`/services/${expertiseToSlug[skill]}`}
-                          className="flex items-center justify-between bg-gray-900 border border-gray-800 rounded-xl px-4 py-3 hover:border-yellow-500/50 hover:bg-gray-800 transition-all group"
+                          className="flex items-center justify-between bg-gray-900 border border-gray-800 rounded-xl px-4 py-3 hover:border-brand-500/50 hover:bg-gray-800 transition-all group"
                         >
                           <div className="min-w-0 mr-2">
-                            <p className="text-white font-semibold text-sm group-hover:text-yellow-400 transition-colors">{skill}</p>
+                            <p className="text-white font-semibold text-sm group-hover:text-brand-400 transition-colors">{skill}</p>
                             {svc && (
                               <p className="text-gray-400 text-xs mt-0.5">From {svc.price} · {svc.duration}</p>
                             )}
                           </div>
-                          <ChevronRight className="w-4 h-4 text-gray-500 group-hover:text-yellow-500 transition-colors flex-shrink-0" />
+                          <ChevronRight className="w-4 h-4 text-gray-500 group-hover:text-brand-500 transition-colors flex-shrink-0" />
                         </Link>
                       );
                     })}
@@ -329,7 +329,7 @@ export default function TherapistDetail() {
               </div>
 
               {/* Why book */}
-              <div className="bg-gray-900 border border-yellow-500/20 rounded-2xl p-5">
+              <div className="bg-gray-900 border border-brand-500/20 rounded-2xl p-5">
                 <h2 className="text-white font-bold text-lg mb-4">Why Book with {therapist.name}?</h2>
                 <ul className="space-y-3 text-gray-300 text-sm">
                   {[
@@ -340,7 +340,7 @@ export default function TherapistDetail() {
                     "Available 7 days a week including weekends and evenings",
                   ].map((point, i) => (
                     <li key={i} className="flex items-start gap-2">
-                      <span className="text-yellow-500 flex-shrink-0 mt-0.5">✦</span>
+                      <span className="text-brand-500 flex-shrink-0 mt-0.5">✦</span>
                       <span>{point}</span>
                     </li>
                   ))}
@@ -348,7 +348,7 @@ export default function TherapistDetail() {
               </div>
 
               {/* CTA */}
-              <div className="bg-gradient-to-r from-yellow-600/20 to-yellow-500/10 border border-yellow-500/30 rounded-2xl p-5 text-center">
+              <div className="bg-gradient-to-r from-brand-600/20 to-brand-500/10 border border-brand-500/30 rounded-2xl p-5 text-center">
                 <h2 className="text-xl font-bold text-white mb-2">Ready to Book with {therapist.name}?</h2>
                 <p className="text-gray-400 mb-4 text-sm">
                   Secure your session now. Sessions available 7 days a week at our Sandton location.
@@ -357,13 +357,13 @@ export default function TherapistDetail() {
                   <a
                     href={`https://wa.me/${spaInfo.phoneRaw}?text=Hi, I'd like to book a session with ${therapist.name}`}
                     target="_blank" rel="noreferrer"
-                    className="bg-yellow-500 text-black font-bold px-6 py-3 rounded-lg flex items-center justify-center gap-2 hover:bg-yellow-400 transition-colors text-sm"
+                    className="bg-brand-500 text-black font-bold px-6 py-3 rounded-lg flex items-center justify-center gap-2 hover:bg-brand-400 transition-colors text-sm"
                   >
                     <MessageCircle className="w-4 h-4" /> Book Now on WhatsApp
                   </a>
                   <Link
                     to="/therapists"
-                    className="border border-gray-600 text-white px-6 py-3 rounded-lg hover:border-yellow-500 hover:text-yellow-500 transition-colors text-sm font-semibold"
+                    className="border border-gray-600 text-white px-6 py-3 rounded-lg hover:border-brand-500 hover:text-brand-500 transition-colors text-sm font-semibold"
                   >
                     View All Therapists
                   </Link>
@@ -378,7 +378,7 @@ export default function TherapistDetail() {
         <div className="bg-gray-950 py-12 px-4 border-t border-gray-800">
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-8">
-              <p className="text-yellow-500 text-xs uppercase tracking-widest mb-2">Our Team</p>
+              <p className="text-brand-500 text-xs uppercase tracking-widest mb-2">Our Team</p>
               <h2 className="text-2xl font-bold text-white">Meet Our Other Therapists</h2>
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3">
@@ -389,7 +389,7 @@ export default function TherapistDetail() {
             <div className="text-center mt-8">
               <Link
                 to="/therapists"
-                className="border border-yellow-500 text-yellow-500 font-semibold px-8 py-3 rounded hover:bg-yellow-500 hover:text-black transition-colors inline-block"
+                className="border border-brand-500 text-brand-500 font-semibold px-8 py-3 rounded hover:bg-brand-500 hover:text-black transition-colors inline-block"
               >
                 View All Therapists
               </Link>

@@ -8,7 +8,7 @@ export default function TherapistsGallerySection({ title = "Meet Our Therapists"
     <section className="bg-gray-950 py-20 px-4 border-t border-gray-800">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-10">
-          <p className="text-yellow-500 text-xs uppercase tracking-widest mb-3">Our Team</p>
+          <p className="text-brand-500 text-xs uppercase tracking-widest mb-3">Our Team</p>
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">{title}</h2>
           <p className="text-gray-400 max-w-xl mx-auto text-sm">{subtitle}</p>
         </div>
@@ -20,7 +20,7 @@ export default function TherapistsGallerySection({ title = "Meet Our Therapists"
         <div className="text-center">
           <Link
             to="/therapists"
-            className="border border-yellow-500 text-yellow-500 font-semibold px-8 py-3 rounded hover:bg-yellow-500 hover:text-black transition-colors inline-block"
+            className="border border-brand-500 text-brand-500 font-semibold px-8 py-3 rounded hover:bg-brand-500 hover:text-black transition-colors inline-block"
           >
             View All Therapists
           </Link>

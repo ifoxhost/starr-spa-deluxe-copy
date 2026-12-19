@@ -4,7 +4,7 @@ export const serviceCategories = [
   { id: "massage", name: "Massage Services", slug: "massage-services", description: "Our core massage services" },
   { id: "nuru", name: "Nuru Massage", slug: "nuru-massage", description: "Signature Nuru massage" },
   { id: "double", name: "Double Massage (4 Hands)", slug: "double-massage", description: "Four hands luxury" },
-  { id: "escort", name: "Gentlemen Escort Services", slug: "escort-services", description: "Professional escort services" },
+  { id: "escort", name: "Escort Services", slug: "escort-services", description: "Professional escort services" },
   { id: "grooming", name: "Grooming & Waxing Services", slug: "grooming-services", description: "Professional grooming" }
 ];
 

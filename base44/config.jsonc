@@ -1,5 +1,5 @@
 {
-  "name": "Gentlemen Spa Deluxe",
+  "name": "Starr Spa",
   "site": {
     "installCommand": "npm install",
     "buildCommand": "npm run build",

@@ -7,7 +7,7 @@ const WhatsAppButton = () => {
     <div className="fixed bottom-6 right-6 z-50 flex flex-col gap-3">
       <a
         href={`tel:${spaInfo.phone}`}
-        className="bg-gray-800 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg hover:bg-gray-700 transition-colors"
+        className="bg-brand-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg hover:bg-brand-500 transition-colors"
         aria-label="Call us"
       >
         <Phone className="w-6 h-6" />

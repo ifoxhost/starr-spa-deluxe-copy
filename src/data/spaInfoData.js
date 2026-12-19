@@ -1,8 +1,10 @@
 export const spaInfo = {
-  name: "The Gentlemen Spa",
-  phone: "+27 72 652 6718",
-  phoneRaw: "27726526718",
-  email: "info@thegentlemenspa.co.za",
+  name: "Starr Spa",
+  phone: "+27 73 618 1115",
+  phoneRaw: "27736181115",
+  email: "info@starr-spa.co.za",
+  domain: "starr-spa.co.za",
+  website: "https://starr-spa.co.za",
   location: "Sandton, Johannesburg, South Africa",
   note: "We also offer call-out services to your hotel or home.",
   callOutFee: "Call-out fee applies based on distance",
@@ -13,8 +15,8 @@ export const spaInfo = {
     mondayToSaturday: "9:00 AM - 9:00 PM"
   },
   social: {
-    instagram: "https://instagram.com/thegentlemenspa",
-    facebook: "https://facebook.com/thegentlemenspa",
-    twitter: "https://twitter.com/thegentlemenspa"
+    instagram: "https://instagram.com/starrspa",
+    facebook: "https://facebook.com/starrspa",
+    twitter: "https://twitter.com/starrspa"
   }
 };

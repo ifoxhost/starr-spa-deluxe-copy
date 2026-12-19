@@ -15,8 +15,8 @@ export default function ServicesPage() {
   return (
     <>
       <Helmet>
-        <title>Our Services | The Gentlemen Spa</title>
-        <meta name="description" content="Browse all premium massage and spa services at The Gentlemen Spa, Sandton." />
+        <title>Our Services | Starr Spa</title>
+        <meta name="description" content="Browse all premium massage and spa services at Starr Spa, Sandton." />
       </Helmet>
       <Navbar />
       <WhatsAppButton />
@@ -27,7 +27,7 @@ export default function ServicesPage() {
             alt="Our Premium Services" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-b from-black/70 to-black/90 flex items-center justify-center">
             <div className="text-center px-4">
-              <p className="text-yellow-500 text-sm uppercase tracking-widest mb-3">What We Offer</p>
+              <p className="text-brand-500 text-sm uppercase tracking-widest mb-3">What We Offer</p>
               <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">Our Premium Services</h1>
               <p className="text-gray-300 text-lg">Tailored luxury experiences for the distinguished gentleman.</p>
             </div>
@@ -39,14 +39,14 @@ export default function ServicesPage() {
           <div className="max-w-7xl mx-auto flex gap-2 overflow-x-auto pb-1">
             <button
               onClick={() => setActiveCategory("all")}
-              className={`whitespace-nowrap px-4 py-2 rounded text-sm font-medium transition-colors ${activeCategory === "all" ? "bg-yellow-500 text-black" : "bg-gray-800 text-gray-300 hover:bg-gray-700"}`}>
+              className={`whitespace-nowrap px-4 py-2 rounded text-sm font-medium transition-colors ${activeCategory === "all" ? "bg-brand-500 text-black" : "bg-gray-800 text-gray-300 hover:bg-gray-700"}`}>
               All Services
             </button>
             {serviceCategories.map(cat => (
               <button
                 key={cat.id}
                 onClick={() => setActiveCategory(cat.id)}
-                className={`whitespace-nowrap px-4 py-2 rounded text-sm font-medium transition-colors ${activeCategory === cat.id ? "bg-yellow-500 text-black" : "bg-gray-800 text-gray-300 hover:bg-gray-700"}`}>
+                className={`whitespace-nowrap px-4 py-2 rounded text-sm font-medium transition-colors ${activeCategory === cat.id ? "bg-brand-500 text-black" : "bg-gray-800 text-gray-300 hover:bg-gray-700"}`}>
                 {cat.name}
               </button>
             ))}

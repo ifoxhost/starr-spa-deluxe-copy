@@ -25,7 +25,7 @@ export default function ServiceDetail() {
         <div className="min-h-screen bg-black flex items-center justify-center pt-16">
           <div className="text-center">
             <h1 className="text-3xl font-bold text-white mb-4">Service Not Found</h1>
-            <Link to="/services" className="text-yellow-500 hover:underline">← Back to Services</Link>
+            <Link to="/services" className="text-brand-500 hover:underline">← Back to Services</Link>
           </div>
         </div>
         <Footer />
@@ -46,7 +46,7 @@ export default function ServiceDetail() {
   return (
     <>
       <Helmet>
-        <title>{service.title} | The Gentlemen Spa</title>
+        <title>{service.title} | Starr Spa</title>
         <meta name="description" content={service.description} />
       </Helmet>
       <Navbar />
@@ -58,10 +58,10 @@ export default function ServiceDetail() {
           <img src={service.image} alt={service.title} className="w-full h-72 md:h-96 object-cover opacity-50" />
           <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent flex items-end">
             <div className="max-w-7xl mx-auto px-4 pb-10 w-full">
-              {category && <span className="text-yellow-500 text-xs uppercase tracking-widest">{category.name}</span>}
+              {category && <span className="text-brand-500 text-xs uppercase tracking-widest">{category.name}</span>}
               <h1 className="text-3xl md:text-5xl font-bold text-white mt-2">{service.title}</h1>
               <div className="flex gap-4 mt-3">
-                <span className="text-yellow-500 font-bold text-xl">{service.price}</span>
+                <span className="text-brand-500 font-bold text-xl">{service.price}</span>
                 <span className="text-gray-400 flex items-center gap-1"><Clock className="w-4 h-4" />{service.duration}</span>
               </div>
             </div>
@@ -87,7 +87,7 @@ export default function ServiceDetail() {
                   {service.priceOptions.map((opt, i) => (
                     <div key={i} className="bg-gray-900 border border-gray-800 rounded-lg p-4 flex justify-between items-center">
                       <span className="text-gray-300">{opt.duration}</span>
-                      <span className="text-yellow-500 font-bold">{opt.price}</span>
+                      <span className="text-brand-500 font-bold">{opt.price}</span>
                     </div>
                   ))}
                 </div>
@@ -100,7 +100,7 @@ export default function ServiceDetail() {
               <div className="grid sm:grid-cols-3 gap-4">
                 {["Stress Relief", "Improved Circulation", "Deep Relaxation"].map((b, i) => (
                   <div key={i} className="bg-gray-900 rounded-lg p-4">
-                    <CheckCircle className="w-6 h-6 text-yellow-500 mb-2" />
+                    <CheckCircle className="w-6 h-6 text-brand-500 mb-2" />
                     <p className="text-white font-medium text-sm">{b}</p>
                   </div>
                 ))}
@@ -124,16 +124,16 @@ export default function ServiceDetail() {
           {/* Sidebar */}
           <div className="space-y-6">
             {/* Book CTA */}
-            <div className="bg-gray-900 rounded-lg p-6 border border-yellow-500/30 sticky top-24">
+            <div className="bg-gray-900 rounded-lg p-6 border border-brand-500/30 sticky top-24">
               <h3 className="text-white font-bold text-lg mb-4">Book This Service</h3>
               <p className="text-gray-400 text-sm mb-6">Contact us to book your session. Full therapist profiles shared privately.</p>
               <div className="space-y-3">
                 <a href={`https://wa.me/${spaInfo.phoneRaw}`} target="_blank" rel="noreferrer"
-                  className="w-full bg-yellow-500 text-black font-bold py-3 rounded flex items-center justify-center gap-2 hover:bg-yellow-400 transition-colors">
+                  className="w-full bg-brand-500 text-black font-bold py-3 rounded flex items-center justify-center gap-2 hover:bg-brand-400 transition-colors">
                   <MessageCircle className="w-5 h-5" /> Book via WhatsApp
                 </a>
                 <a href={`tel:${spaInfo.phone}`}
-                  className="w-full border border-gray-600 text-white py-3 rounded flex items-center justify-center gap-2 hover:border-yellow-500 hover:text-yellow-500 transition-colors">
+                  className="w-full border border-gray-600 text-white py-3 rounded flex items-center justify-center gap-2 hover:border-brand-500 hover:text-brand-500 transition-colors">
                   <Phone className="w-5 h-5" /> {spaInfo.phone}
                 </a>
               </div>
@@ -141,13 +141,13 @@ export default function ServiceDetail() {
 
             {/* Location */}
             <div className="bg-gray-900 rounded-lg p-6 border border-gray-800">
-              <h3 className="text-white font-bold mb-4 flex items-center gap-2"><MapPin className="w-4 h-4 text-yellow-500" /> Location & Hours</h3>
+              <h3 className="text-white font-bold mb-4 flex items-center gap-2"><MapPin className="w-4 h-4 text-brand-500" /> Location & Hours</h3>
               <p className="text-gray-400 text-sm mb-3">{spaInfo.location}</p>
               <p className="text-gray-500 text-xs mb-4">{spaInfo.note}</p>
               <div className="space-y-2 text-xs">
-                <div className="flex justify-between text-gray-400"><span>Mon–Fri</span><span className="text-yellow-500">9AM–9PM</span></div>
-                <div className="flex justify-between text-gray-400"><span>Saturday</span><span className="text-yellow-500">10AM–8PM</span></div>
-                <div className="flex justify-between text-gray-400"><span>Sunday</span><span className="text-yellow-500">10AM–6PM</span></div>
+                <div className="flex justify-between text-gray-400"><span>Mon–Fri</span><span className="text-brand-500">9AM–9PM</span></div>
+                <div className="flex justify-between text-gray-400"><span>Saturday</span><span className="text-brand-500">10AM–8PM</span></div>
+                <div className="flex justify-between text-gray-400"><span>Sunday</span><span className="text-brand-500">10AM–6PM</span></div>
               </div>
             </div>
           </div>
