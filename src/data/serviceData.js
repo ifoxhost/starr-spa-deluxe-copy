@@ -28,64 +28,64 @@ export const services = [
   {
     id: 1, title: "Swedish Massage",
     description: "Slow, flowing strokes with warm oil ease surface tension and quiet a busy mind. Our Swedish massage is the reset after a heavy month, blending gentle pressure with an unhurried, almost meditative rhythm in a private suite.",
-    seoDescription: "Relaxing Swedish massage in Sandton with warm oils and slow, flowing strokes. From R600 for 30 minutes. Book Starr Spa on WhatsApp today.",
+    seoDescription: "Relaxing Swedish massage in Sandton with warm oils and slow, flowing strokes. From R700 for 30 minutes. Book Starr Spa on WhatsApp today.",
     price: "R1000", duration: "60 min",
     image: IMG.swedish,
-    priceOptions: [{ duration: "30 min", price: "R600" }, { duration: "60 min", price: "R1000" }, { duration: "90 min", price: "R1400" }, { duration: "120 min", price: "R1800" }],
+    priceOptions: [{ duration: "30 min", price: "R700" }, { duration: "60 min", price: "R1000" }, { duration: "90 min", price: "R1500" }, { duration: "120 min", price: "R1800" }],
     category: "massage"
   },
   {
     id: 2, title: "Deep Tissue Massage",
     description: "Firm, deliberate pressure works through the deeper muscle layers to unlock knots in the back, shoulders and neck. Built for gym-goers, desk workers and anyone carrying tension a light massage simply cannot reach.",
-    seoDescription: "Deep tissue massage in Sandton for stubborn knots in the back, neck and shoulders. Firm, focused pressure from R600. Book with Starr Spa.",
+    seoDescription: "Deep tissue massage in Sandton for stubborn knots in the back, neck and shoulders. Firm, focused pressure from R700. Book with Starr Spa.",
     price: "R1000", duration: "60 min",
     image: IMG.deepTissue,
-    priceOptions: [{ duration: "30 min", price: "R600" }, { duration: "60 min", price: "R1000" }, { duration: "90 min", price: "R1400" }, { duration: "120 min", price: "R1800" }],
+    priceOptions: [{ duration: "30 min", price: "R700" }, { duration: "60 min", price: "R1000" }, { duration: "90 min", price: "R1500" }, { duration: "120 min", price: "R1800" }],
     category: "massage"
   },
   {
     id: 3, title: "Sensual Massage",
     description: "A slow-burning full-body massage that layers warm oils, feather-light touch and confident pressure to awaken the senses. For men who want real relaxation with an unmistakably sensual edge.",
-    seoDescription: "Sensual full-body massage in Sandton blending warm oils and slow, confident touch. Private and discreet, from R600. WhatsApp Starr Spa to book.",
+    seoDescription: "Sensual full-body massage in Sandton blending warm oils and slow, confident touch. Private and discreet, from R700. WhatsApp Starr Spa to book.",
     price: "R1000", duration: "60 min",
     image: IMG.sensual,
-    priceOptions: [{ duration: "30 min", price: "R600" }, { duration: "60 min", price: "R1000" }, { duration: "90 min", price: "R1400" }, { duration: "120 min", price: "R1800" }],
+    priceOptions: [{ duration: "30 min", price: "R700" }, { duration: "60 min", price: "R1000" }, { duration: "90 min", price: "R1500" }, { duration: "120 min", price: "R1800" }],
     category: "massage"
   },
   {
     id: 4, title: "Reflexology",
     description: "Skilled thumbs map the pressure points of the feet to calm the nervous system and rebalance the whole body. A quiet, grounding session that leaves you lighter on your feet and clearer in the head.",
-    seoDescription: "Reflexology foot massage in Sandton to calm the nervous system and ease stress. Private sessions from R600 at Starr Spa, Johannesburg.",
+    seoDescription: "Reflexology foot massage in Sandton to calm the nervous system and ease stress. Private sessions from R700 at Starr Spa, Johannesburg.",
     price: "R1000", duration: "60 min",
     image: IMG.reflexology,
-    priceOptions: [{ duration: "30 min", price: "R600" }, { duration: "60 min", price: "R1000" }, { duration: "90 min", price: "R1400" }, { duration: "120 min", price: "R1800" }],
+    priceOptions: [{ duration: "30 min", price: "R700" }, { duration: "60 min", price: "R1000" }, { duration: "90 min", price: "R1500" }, { duration: "120 min", price: "R1800" }],
     category: "massage"
   },
   {
     id: 6, title: "Lingam & Tantric Massage",
     description: "An unhurried tantric session combining breathwork, ritual touch and targeted lingam massage to release stored tension. Slow, respectful and completely private, always guided at your pace.",
-    seoDescription: "Tantric and lingam massage in Sandton: breathwork, ritual touch and deep release in a private suite. From R600, discreetly booked on WhatsApp.",
+    seoDescription: "Tantric and lingam massage in Sandton: breathwork, ritual touch and deep release in a private suite. From R700, discreetly booked on WhatsApp.",
     price: "R1000", duration: "60 min",
     image: IMG.tantric,
-    priceOptions: [{ duration: "30 min", price: "R600" }, { duration: "60 min", price: "R1000" }, { duration: "90 min", price: "R1400" }, { duration: "120 min", price: "R1800" }],
+    priceOptions: [{ duration: "30 min", price: "R700" }, { duration: "60 min", price: "R1000" }, { duration: "90 min", price: "R1500" }, { duration: "120 min", price: "R1800" }],
     category: "massage"
   },
   {
     id: 5, title: "Nuru (Body on Body) Massage",
     description: "Our signature Japanese body-on-body massage uses a silky, ultra-slippery gel so your therapist glides seamlessly across every muscle. Warm, weightless and nothing like a standard spa menu item.",
-    seoDescription: "Authentic Nuru body-on-body massage in Sandton using warming gel and seamless full-body contact. Signature Starr Spa ritual from R600.",
+    seoDescription: "Authentic Nuru body-on-body massage in Sandton using warming gel and seamless full-body contact. Signature Starr Spa ritual from R700.",
     price: "R1000", duration: "60 min",
     image: IMG.nuru,
-    priceOptions: [{ duration: "30 min", price: "R600" }, { duration: "60 min", price: "R1000" }, { duration: "90 min", price: "R1400" }, { duration: "120 min", price: "R1800" }],
+    priceOptions: [{ duration: "30 min", price: "R700" }, { duration: "60 min", price: "R1000" }, { duration: "90 min", price: "R1500" }, { duration: "120 min", price: "R1800" }],
     category: "nuru"
   },
   {
     id: 15, title: "Premium Nuru Experience",
     description: "The full Nuru ritual, extended: heated table, premium gel, low light and ninety uninterrupted minutes of body-to-body flow. Our most requested indulgence for guests who would rather not watch a clock.",
     seoDescription: "Premium 90-minute Nuru experience in Sandton with heated table and premium gel. Starr Spa's most indulgent body-to-body ritual.",
-    price: "R1400", duration: "90 min",
+    price: "R1500", duration: "90 min",
     image: IMG.premiumNuru,
-    priceOptions: [{ duration: "30 min", price: "R600" }, { duration: "60 min", price: "R1000" }, { duration: "90 min", price: "R1400" }, { duration: "120 min", price: "R1800" }],
+    priceOptions: [{ duration: "30 min", price: "R700" }, { duration: "60 min", price: "R1000" }, { duration: "90 min", price: "R1500" }, { duration: "120 min", price: "R1800" }],
     category: "nuru"
   },
   {

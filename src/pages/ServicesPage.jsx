@@ -4,6 +4,7 @@ import Navbar from "@/components/spa/Navbar";
 import Footer from "@/components/spa/Footer";
 import WhatsAppButton from "@/components/spa/WhatsAppButton";
 import ServiceCard from "@/components/spa/ServiceCard";
+import PriceMenuSection from "@/components/spa/PriceMenuSection";
 import TherapistsGallerySection from "@/components/spa/TherapistsGallerySection";
 import { services, serviceCategories } from "@/data/serviceData";
 
@@ -75,6 +76,8 @@ export default function ServicesPage() {
           </div>
         </div>
       </div>
+
+      <PriceMenuSection />
 
       <TherapistsGallerySection title="Meet the Therapists Behind the Magic" subtitle="Our expert therapists are ready to deliver the perfect session for you. Click any profile to view details and book." />
 

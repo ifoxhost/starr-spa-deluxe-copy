@@ -5,7 +5,7 @@ export const spaInfo = {
   email: "info@starr-spa.co.za",
   domain: "starr-spa.co.za",
   website: "https://starr-spa.co.za",
-  location: "Sandton, Johannesburg, South Africa",
+  location: "Sandton City, Johannesburg, South Africa",
   note: "We also offer call-out services to your hotel or home.",
   callOutFee: "Call-out fee applies based on distance",
   hours: {
