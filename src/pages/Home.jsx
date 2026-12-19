@@ -151,8 +151,8 @@ export default function Home() {
             </Link>
           </div>
           <div className="rounded-lg overflow-hidden shadow-2xl shadow-brand-500/10">
-            <img src="https://raw.githubusercontent.com/ifoxhost/gentlemen-spa-deluxe/main/public/lovable-uploads/889c127e-288f-4b6e-9137-934afaf4324b.png"
-              alt="Premium massage therapy at Starr Spa" className="w-full h-80 object-cover" />
+            <img src="https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/561cee8d6fda34681f08f30a4e3cbd53_WhatsAppImage2026-12-13at1629321.jpeg"
+              alt="Starr at Starr Spa in Sandton" className="w-full h-80 object-cover" />
           </div>
         </div>
       </section>
