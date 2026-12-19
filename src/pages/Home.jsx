@@ -11,13 +11,10 @@ import { services } from "@/data/serviceData";
 import { therapists } from "@/data/therapistData";
 import { spaInfo } from "@/data/spaInfoData";
 
-const GH_BASE = "https://raw.githubusercontent.com/ifoxhost/gentlemen-spa-deluxe/main/public/lovable-uploads";
 const HERO_SLIDES = [
-  `${GH_BASE}/a8f8aee2-da3d-4616-a9d2-0f274582479b.png`,
-  `${GH_BASE}/10980635-1dff-4b7c-8845-412eda589fb9.png`,
-  `${GH_BASE}/83425737-5816-4dd2-82f9-9c6a16ff08d8.png`,
-  `${GH_BASE}/78a8941d-5add-461c-b2e4-e1978a555e9e.png`,
-  `${GH_BASE}/9f44e7f6-bc09-4698-a232-2bc47ddb032a.png`,
+  "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/25387ee8092b4915ffb5ec6ffa0ab6e3_images.jpg",
+  "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/3650ce41a6dcef63b95c0553ec4d4122_tantricmassage.png",
+  "https://base44.app/api/apps/6b2699cfb39dc370566309aa/files/mp/public/6b2699cfb39dc370566309aa/07ff3e40c413a8b59eabf3fb8bdbc79f_tips-for-your-first-erotic-massage-what.webp",
 ];
 
 const testimonials = [
