@@ -58,7 +58,7 @@ export default function Home() {
         <div className="relative text-center px-4 max-w-4xl mx-auto">
           <p className="text-brand-500 text-sm uppercase tracking-widest mb-4 font-medium">Sandton, Johannesburg</p>
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
-            Starr<br /><span className="text-brand-500">Spa</span>
+            Starr <span className="text-brand-500">Spa</span>
           </h1>
           <p className="text-gray-300 text-lg md:text-xl mb-8 max-w-2xl mx-auto">
             Experience exclusive luxury massage therapy tailored for the distinguished gentleman.
