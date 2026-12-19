@@ -1,4 +1,4 @@
-export const SITE_URL = "https://starr-spa.base44.app";
+export const SITE_URL = "https://starr-spa.co.za";
 export const BRAND = "Starr Spa";
 export const PHONE = "+27736181115";
 export const EMAIL = "info@starr-spa.co.za";
